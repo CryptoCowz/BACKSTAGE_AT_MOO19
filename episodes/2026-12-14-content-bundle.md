@@ -38,12 +38,12 @@ No matching BTS draft found in folder. Rely on general newsroom dynamics.
 ---
 
 #### CLIP 3: Newsroom Bullpen
-* **Google Flow Prompt:** 2D cartoon animation, 9:16 vertical ratio. Open-plan newsroom bullpen. Miles, a nervous twitchy bull producer in glasses holding an iPad displaying colorful charts, cringes as Cinnamon Champagne, a sassy red-blazer cow reporter, holds up a glittering "Gratitude & Healing Crystal" near a glowing server rack.
-* **Character Reference:** Miles, Cinnamon Champagne (`political reporter.jpg`)
-* **Camera Direction:** Static medium shot with quick pan-left when Miles frantically taps his iPad screen.
+* **Google Flow Prompt:** 2D cartoon animation, 9:16 vertical ratio. Open-plan newsroom bullpen. Isaac, a nervous twitchy bull producer in glasses holding an iPad displaying colorful charts, cringes as Cinnamon Champagne, a sassy red-blazer cow reporter, holds up a glittering "Gratitude & Healing Crystal" near a glowing server rack.
+* **Character Reference:** Isaac, Cinnamon Champagne (`political reporter.jpg`)
+* **Camera Direction:** Static medium shot with quick pan-left when Isaac frantically taps his iPad screen.
 * **Dialogue:**
-  **MILES:** "Cinnamon! Stop smudging the server room! The vibe-risk score on the G20 video summit headline is already in the deep red!"
-  **CINNAMON:** "Miles, honey, if Burnham's gonna call out Putin on Zoom, this newsroom needs an aura cleanse, not a spreadsheet!"
+  **ISAAC:** "Cinnamon! Stop smudging the server room! The vibe-risk score on the G20 video summit headline is already in the deep red!"
+  **CINNAMON:** "Isaac, honey, if Burnham's gonna call out Putin on Zoom, this newsroom needs an aura cleanse, not a spreadsheet!"
 
 ---
 
@@ -116,7 +116,7 @@ NOT have this newsroom acting like the main tent.
 2. SERBIAN EXPLOSIONS:
    - 14 dead in Barič, military plants on fire, and zero clear answers. 
    - I want FACTS, not conspiracy theories about rogue drones or farm 
-     equipment rebellions. Miles, keep your "vibe-risk metrics" off my desk 
+     equipment rebellions. Isaac, keep your "vibe-risk metrics" off my desk 
      until you have actual ballistics reports.
 
 3. G20 VIRTUAL SUMMIT:

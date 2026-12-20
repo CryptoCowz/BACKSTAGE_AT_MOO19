@@ -15,7 +15,7 @@
 ﻿COWRENT AFFAIRS | NOVEMBER 17–20, 2026
 Cowrent Affairs — The Hot Seat & the Cold Open
 November 17–20, 2026
-Episode context: Pete Hegseth is Cowrent Affairs’ featured interview guest for the week. Tiffany is delighted: her welcome is warm, her patriotic enthusiasm unmistakable, and her questions invite the confident, plainspoken exchange she came for. Valhalla sees an opportunity to test the secretary’s arguments rather than admire their delivery. Eight self-contained featured clips present selected exchanges through host setups, punchy guest responses and character-driven closing lines. The posts introduce each released clip and the guest’s visit to Cowrent Affairs. Hegseth speaks as an unapologetically proud veteran, not a cautious panelist. The hosts do not address each other in their promos or introductory posts; their ideological collision explodes in the accompanying bickering. Behind the scenes, Cinnamon’s unauthorized copier-vendor perks become a battle over guest access while Miles tries to keep the interview edit out of the hosts’ continuing contest to own the last word.
+Episode context: Pete Hegseth is Cowrent Affairs’ featured interview guest for the week. Tiffany is delighted: her welcome is warm, her patriotic enthusiasm unmistakable, and her questions invite the confident, plainspoken exchange she came for. Valhalla sees an opportunity to test the secretary’s arguments rather than admire their delivery. Eight self-contained featured clips present selected exchanges through host setups, punchy guest responses and character-driven closing lines. The posts introduce each released clip and the guest’s visit to Cowrent Affairs. Hegseth speaks as an unapologetically proud veteran, not a cautious panelist. The hosts do not address each other in their promos or introductory posts; their ideological collision explodes in the accompanying bickering. Behind the scenes, Cinnamon’s unauthorized copier-vendor perks become a battle over guest access while Isaac tries to keep the interview edit out of the hosts’ continuing contest to own the last word.
 Interview format: Each featured clip totals 120–130 spoken words across a host setup, a Hegseth response and a closing point. The intro post supplies a separate comic premise and context—not the video repeated in writing. Bickering follows the specific guest response and escalates the hosts’ opposing interpretations.
 Tuesday, November 17, 2026 — The Flag and the Orders
 Tiffany — Introductory X post
@@ -67,12 +67,12 @@ Pete Hegseth: I answer for decisions. I don't apologize for defending America. D
 ---
 
 #### CLIP 3: Newsroom Bullpen (0:20–0:30)
-* **Google Flow Prompt:** 2D clean bold animated style, flat cel shading, black outlines. Newsroom office setting. Miles, a skinny nervous bull producer with glasses, holding a tablet displaying a neon pink graph labeled "Vibe-Risk Score." Cinnamon Champagne, a sassy red-blazer cow reporter with big curly hair, sits on the edge of a desk sipping a dark roast espresso.
-* **Character Tags:** Miles (Producer), Cinnamon Champagne (political reporter.jpg)
-* **Camera Direction:** Mid-shot, rapid whip-pan from Miles' tablet to Cinnamon's smirking face.
+* **Google Flow Prompt:** 2D clean bold animated style, flat cel shading, black outlines. Newsroom office setting. Isaac, a skinny nervous bull producer with glasses, holding a tablet displaying a neon pink graph labeled "Vibe-Risk Score." Cinnamon Champagne, a sassy red-blazer cow reporter with big curly hair, sits on the edge of a desk sipping a dark roast espresso.
+* **Character Tags:** Isaac (Producer), Cinnamon Champagne (political reporter.jpg)
+* **Camera Direction:** Mid-shot, rapid whip-pan from Isaac' tablet to Cinnamon's smirking face.
 * **Dialogue:**
-  **MILES:** "Cinnamon! The copier vendor’s foam-to-milk ratio is spiking our newsroom Vibe-Risk Score into the red! We can't edit the Hegseth segment under high caffeine!"
-  **CINNAMON:** "Miles, sweetie, high caffeine is the only reason this network covers tariffs and stray dogs in the same hour."
+  **ISAAC:** "Cinnamon! The copier vendor’s foam-to-milk ratio is spiking our newsroom Vibe-Risk Score into the red! We can't edit the Hegseth segment under high caffeine!"
+  **CINNAMON:** "Isaac, sweetie, high caffeine is the only reason this network covers tariffs and stray dogs in the same hour."
 
 ---
 
@@ -127,7 +127,7 @@ Champagne accepted a "Commercial-Grade Dual-Boiler
 Espresso System" from our leasing vendor in exchange 
 for priority press passes to the Hegseth interview. 
 Effective immediately, the machine is impounded in my 
-office. Miles' "Vibe-Risk Metrics" regarding milk 
+office. Isaac' "Vibe-Risk Metrics" regarding milk 
 foaming levels are hereby shredded.
 
 2. HEGSETH EDITORIAL AUDIT:

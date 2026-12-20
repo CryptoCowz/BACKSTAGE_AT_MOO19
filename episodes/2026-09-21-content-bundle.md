@@ -16,7 +16,7 @@
 Cowrent Affairs — “Credentials, Control, and the Big Brass Button”
 Episode dates: September 22–24, 2026
 Episode context: Washington is staging an argument about access: access to the White House, access to an honest investigation, access to global bargaining tables, access to an Arctic security arrangement, and access to a 250-foot monument that may or may not want a drone bay. Tiffany and Valhalla take six separate trend-led fights and make the same demand in different accents: if power wants respect, it should be able to explain the door, the rule, and the receipt.
-Continuing secondary storyline: The Nameplate War becomes the Credential Crisis. After Thaddeus renamed the shared newsroom corner THE CORNER OF MUTUALLY ASSURED COMPETENCE, Cinnamon and Miles both decide that access control is the only fair way to settle who belongs there. Miles introduces color-coded production badges; Cinnamon counters with “energetic clearance” bracelets. Thaddeus has not agreed to either system, which makes both of them even more certain they are already in charge.
+Continuing secondary storyline: The Nameplate War becomes the Credential Crisis. After Thaddeus renamed the shared newsroom corner THE CORNER OF MUTUALLY ASSURED COMPETENCE, Cinnamon and Isaac both decide that access control is the only fair way to settle who belongs there. Isaac introduces color-coded production badges; Cinnamon counters with “energetic clearance” bracelets. Thaddeus has not agreed to either system, which makes both of them even more certain they are already in charge.
 Tuesday, September 22, 2026 — Chapter One: Badge Check at the Republic
 Tiffany — Introductory X post
 Post time: Tuesday, September 22, 2026, 3:00 PM local time
@@ -25,7 +25,7 @@ Tiffany — 30-second video script
 President Trump called certain coverage fake and cut CNN, MS NOW, and Politico out of White House access. Now the outlets are suing, and nobody should pretend that question is small just because the people involved own better microphones than most of us.
 The press does not get a velvet rope to the executive branch merely for wearing a lanyard. But a White House should not make access look like a reward system for good behavior either. Set clear credential standards. Enforce them evenly. Let reporters ask hostile questions, then answer them better than they asked them. Conservatism is not fragility with a flag pin. If the rules are sound, they can survive a camera pointed straight at them.
 Possible highlight for behind the scenes
-Tiffany gives Miles a paper press pass stamped QUESTION ME, DARLING. Cinnamon offers a glow-in-the-dark “energetic clearance” bracelet. Thaddeus walks through both checkpoints without stopping and says, “I have clearance because I know where the breaker box is.”
+Tiffany gives Isaac a paper press pass stamped QUESTION ME, DARLING. Cinnamon offers a glow-in-the-dark “energetic clearance” bracelet. Thaddeus walks through both checkpoints without stopping and says, “I have clearance because I know where the breaker box is.”
 Bicker thread beneath Tiffany’s video
 1. Valhalla: A government deciding which criticism earns a doorway is not “standards,” Tiffany. It is a loyalty test wearing sensible shoes.
 2. Tiffany: A press corps deciding it deserves permanent access without standards is not liberty either. It is an old club with a press pass.
@@ -38,7 +38,7 @@ Valhalla — 30-second video script
 Austin just got handed the ugliest version of America’s immigration argument: an ICE-involved shooting, a wounded person, competing official accounts, and a public told to wait while the facts arrive one agency at a time.
 A country can enforce immigration law without turning every operation into a black box with sirens. DHS has its account. The man’s attorney has another. The shooting is under investigation. That is exactly why the investigation must be visible enough to earn trust, not merely announced loudly enough to end questions. If enforcement is strong, show the evidence. If the officer acted lawfully, establish it. If not, accountability cannot be treated like contraband.
 Possible highlight for behind the scenes
-Valhalla sets up a cardboard “TRANSPARENCY WINDOW” with no glass in it. Miles adds a 14-step evidence-release checklist. Cinnamon hangs privacy curtains across the window, t
+Valhalla sets up a cardboard “TRANSPARENCY WINDOW” with no glass in it. Isaac adds a 14-step evidence-release checklist. Cinnamon hangs privacy curtains across the window, t
 
 ---
 
@@ -73,12 +73,12 @@ Here is your complete 3-post Instagram publishing package for **MOO19 News / Cow
 ---
 
 #### **CLIP 3 (0:20 – 0:30): Newsroom Bullpen (Metrics vs. Mood)**
-* **Google Flow Prompt:** `2D animated style, 9:16 aspect ratio. Miles, a hyper-analytical producer bull in a sweater vest, scanning color-coded badges with a barcode reader, while Cinnamon Champagne (political reporter.jpg), a red-blazer cow, hangs velvet privacy curtains over a cardboard cutout frame labeled 'TRANSPARENCY WINDOW'. Flat cel shading, studio background.`
-* **Character Reference Tag:** Cinnamon Champagne (`political reporter.jpg`), Miles
-* **Camera Directions:** Whip-pan from Miles’ digital scanner to Cinnamon dramatically fluffing velvet curtains.
+* **Google Flow Prompt:** `2D animated style, 9:16 aspect ratio. Isaac, a hyper-analytical producer bull in a sweater vest, scanning color-coded badges with a barcode reader, while Cinnamon Champagne (political reporter.jpg), a red-blazer cow, hangs velvet privacy curtains over a cardboard cutout frame labeled 'TRANSPARENCY WINDOW'. Flat cel shading, studio background.`
+* **Character Reference Tag:** Cinnamon Champagne (`political reporter.jpg`), Isaac
+* **Camera Directions:** Whip-pan from Isaac’ digital scanner to Cinnamon dramatically fluffing velvet curtains.
 * **Dialogue:**  
-  **MILES:** "Your energetic clearance bracelet has a Level 4 Vibe-Risk score, Cinnamon!"  
-  **CINNAMON:** "Your color-coded badge is blocking my heart-chakra access to the copy machine, Miles!"
+  **ISAAC:** "Your energetic clearance bracelet has a Level 4 Vibe-Risk score, Cinnamon!"  
+  **CINNAMON:** "Your color-coded badge is blocking my heart-chakra access to the copy machine, Isaac!"
 
 ---
 
@@ -103,7 +103,7 @@ Here is your complete 3-post Instagram publishing package for **MOO19 News / Cow
 ---
 
 #### **CLIP 6 (0:50 – 1:00): Hallway Fallout / Slammed Door**
-* **Google Flow Prompt:** `2D animated style, 9:16 aspect ratio. Thaddeus (Jonah.jpg) stomping past Miles' badge scanner and ripping down Cinnamon's cardboard 'TRANSPARENCY WINDOW', furiously kicking open an electrical panel labeled 'MAIN BREAKER'. Sparks fly in bold 2D cartoon style.`
+* **Google Flow Prompt:** `2D animated style, 9:16 aspect ratio. Thaddeus (Jonah.jpg) stomping past Isaac' badge scanner and ripping down Cinnamon's cardboard 'TRANSPARENCY WINDOW', furiously kicking open an electrical panel labeled 'MAIN BREAKER'. Sparks fly in bold 2D cartoon style.`
 * **Character Reference Tag:** Thaddeus (`Jonah.jpg`)
 * **Camera Directions:** Low angle tracking shot following Thaddeus as he kicks the electrical box door open.
 * **Dialogue:**  
@@ -112,7 +112,7 @@ Here is your complete 3-post Instagram publishing package for **MOO19 News / Cow
 ---
 
 **REEL CAPTION:**
-When the White House starts revoking credentials, the MOO19 newsroom decides to start revoking desk space. Miles brought a 14-step badge system. Cinnamon brought glow-in-the-dark vibe bracelets. Thaddeus brought a pair of wire cutters. 
+When the White House starts revoking credentials, the MOO19 newsroom decides to start revoking desk space. Isaac brought a 14-step badge system. Cinnamon brought glow-in-the-dark vibe bracelets. Thaddeus brought a pair of wire cutters. 
 
 Who actually holds power when the credentials get revoked? Watch Tiffany and Valhalla debate press freedom vs. executive control—while the newsroom burns down behind them.
 
@@ -144,7 +144,7 @@ Near the Water Cooler" and briefly designated as "THE CORNER OF
 MUTUALLY ASSURED COMPETENCE" is once again PUBLIC SPACE.
 
 I have confiscated:
-1. Miles’ 41-page "Color-Coded Badge & Vibe-Risk Access Matrix."
+1. Isaac’ 41-page "Color-Coded Badge & Vibe-Risk Access Matrix."
 2. Cinnamon’s box of glow-in-the-dark "Energetic Clearance" wristbands.
 3. The cardboard frame labeled "TRANSPARENCY WINDOW" (which had 
    neither transparency nor glass).

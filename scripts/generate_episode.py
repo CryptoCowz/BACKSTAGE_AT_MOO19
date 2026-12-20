@@ -105,7 +105,7 @@ def generate_episode_bundle(news_context, bts_context):
     - Skip Zinfandel: Smug pompadour bull lead anchor, purple tie, obsessed with golf and liquor (NEWSCASTER_v2.jpg).
     - Noelle Piper Grace: Glamorous blonde cow co-anchor, green dress, pearl necklace, cultured airhead (CO ANCHOR.jpg).
     - Cinnamon Champagne: Sassy red-blazer cow reporter, loves social justice, morale rituals, and gratitude tools (political reporter.jpg).
-    - Miles: Hyper-analytical producer obsessed with workflow metrics, spreadsheets, and vibe-risk scores.
+    - Isaac: Hyper-analytical producer obsessed with workflow metrics, spreadsheets, and vibe-risk scores.
     - Sunshine Innocent Nimbus: Deadpan goth weather girl cow, black lipstick, pentagram necklace (weather_v2.jpg).
 
     Visual Style: Clean, bold 2D cartoon animation with defined black outlines and flat cel shading matching The Pasture ecosystem.
@@ -124,7 +124,7 @@ def generate_episode_bundle(news_context, bts_context):
     Generate 6 sequential 10-second clips integrating the physical BTS gags and props from the production draft:
     - Clip 1: Thaddeus' Corner Office (assignment clash using props/memos from draft)
     - Clip 2: Station Hallway Walk-and-Talk (Tiffany & Valhalla bickering over the headline topic)
-    - Clip 3: Newsroom Bullpen (Animate the specific "Metrics vs. Mood War" gag between Miles & Cinnamon)
+    - Clip 3: Newsroom Bullpen (Animate the specific "Metrics vs. Mood War" gag between Isaac & Cinnamon)
     - Clip 4: MOO19 News Anchor Desk (Skip & Noelle pre-show vanity and oblivious banter)
     - Clip 5: Live Pundit Crossfire Desk (Tiffany vs. Valhalla using dialogue beats from the draft)
     - Clip 6: Hallway Fallout / Slammed Door (Thaddeus reacting to the physical prop disaster)

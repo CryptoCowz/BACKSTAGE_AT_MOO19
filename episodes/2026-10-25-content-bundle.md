@@ -16,7 +16,7 @@
 “Five Days, Forty-Seven Grievances & a Ballot Box”
 Episode dates: October 17–19, 2026
 Episode context: The country is running two opposite errands at once: trying to grieve and make sense of a devastating school shooting in Bend, Oregon, while Washington runs another personality-speed trial for the cameras. A five-day press-secretary tenure has already become a political unit of measurement. Rumors about who controls the White House have turned into a loyalty recital. Protest organizers are repackaging outrage as voter logistics, ICE is chasing a numbers target it insists is not a quota, and the refugee program is being asked to explain why its narrow front door is marked for one preferred group. Tiffany wants a country that can protect people, enforce laws, and still tell the truth about its machinery. Valhalla wants every glossy official story held up to the light until the seams start arguing back.
-Continuing secondary storyline: The Five-Day Review Board. After watching a White House spokesperson last five days, Thaddeus announces that every newsroom role will now be “acting” until it survives one workweek. Cinnamon promptly prints herself a badge reading Acting Senior Acting Assistant. Miles builds a stability matrix with 47 tabs, one for each unsigned grievance found in the Spokesbox. The Spokesbox itself has now served longer than several political careers, which makes it insufferably smug despite being made of cereal packaging.
+Continuing secondary storyline: The Five-Day Review Board. After watching a White House spokesperson last five days, Thaddeus announces that every newsroom role will now be “acting” until it survives one workweek. Cinnamon promptly prints herself a badge reading Acting Senior Acting Assistant. Isaac builds a stability matrix with 47 tabs, one for each unsigned grievance found in the Spokesbox. The Spokesbox itself has now served longer than several political careers, which makes it insufferably smug despite being made of cereal packaging.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Saturday, October 17, 2026 — Chapter One: The Locked Door and the Revolving Podium
 Tiffany — Introductory X post
@@ -64,12 +64,12 @@ Here is the complete 3-post publishing package for the **MOO19 News / Cowrent Af
 ---
 
 #### **Clip 3: Newsroom Bullpen** (0:20–0:30)
-* **Google Flow Prompt:** 2D cartoon animation, flat cel shading, vertical 9:16 layout. Inside a newsroom bullpen with computer monitors and glowing spreadsheets. A hyper-analytical male producer with glasses (Miles) holds up a massive printed spreadsheet titled 'Vibe-Risk Matrix (47 Tabs)'. Beside him, a sassy cow reporter in a bright red blazer (Cinnamon, political reporter.jpg) proudly slaps a oversized laminated label onto her lapel that reads 'ACTING SENIOR ACTING ASSISTANT'.
-* **Character Reference Tags:** Miles & Cinnamon Champagne (`political reporter.jpg`)
-* **Camera Directions:** Quick whip-pan from Miles’ massive spreadsheet to a close-up of Cinnamon tapping her ridiculous new badge.
+* **Google Flow Prompt:** 2D cartoon animation, flat cel shading, vertical 9:16 layout. Inside a newsroom bullpen with computer monitors and glowing spreadsheets. A hyper-analytical male producer with glasses (Isaac) holds up a massive printed spreadsheet titled 'Vibe-Risk Matrix (47 Tabs)'. Beside him, a sassy cow reporter in a bright red blazer (Cinnamon, political reporter.jpg) proudly slaps a oversized laminated label onto her lapel that reads 'ACTING SENIOR ACTING ASSISTANT'.
+* **Character Reference Tags:** Isaac & Cinnamon Champagne (`political reporter.jpg`)
+* **Camera Directions:** Quick whip-pan from Isaac’ massive spreadsheet to a close-up of Cinnamon tapping her ridiculous new badge.
 * **Dialogue:**  
-  **MILES:** "My matrix tracked 47 grievances inside the Spokesbox. Our stability score is currently negative seven!"  
-  **CINNAMON:** "Log it all you want, Miles! That’s *Acting Senior Acting Assistant* Cinnamon to you!"
+  **ISAAC:** "My matrix tracked 47 grievances inside the Spokesbox. Our stability score is currently negative seven!"  
+  **CINNAMON:** "Log it all you want, Isaac! That’s *Acting Senior Acting Assistant* Cinnamon to you!"
 
 ---
 
@@ -139,7 +139,7 @@ of the latest White House Press Secretary:
    not have job security; you have a countdown timer.
 
 2. THE SPOKESBOX PROTOCOL:
-   Miles has constructed a 47-tab 'Vibe-Risk Matrix' inside the 
+   Isaac has constructed a 47-tab 'Vibe-Risk Matrix' inside the 
    bullpen. If your news segment causes more than three unscheduled 
    screaming matches before Wednesday, your podium privileges will 
    be reassigned to the Cereal Spokesbox currently sitting on my desk.
@@ -152,7 +152,7 @@ of the latest White House Press Secretary:
    Tiffany and Valhalla: Keep the crossfire on set. Any further 
    unauthorized hallway debates regarding school safety architecture 
    or action-movie tropes will result in mandatory 12-hour shifts 
-   covering international election turnout metrics with Miles.
+   covering international election turnout metrics with Isaac.
 
 Do your jobs. Keep your heads down. Don't touch my cigar.
 

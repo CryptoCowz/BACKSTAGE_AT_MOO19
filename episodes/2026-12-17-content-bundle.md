@@ -41,11 +41,11 @@ No matching BTS draft found in folder. Rely on general newsroom dynamics.
 ---
 
 #### Clip 3: Newsroom Bullpen (0:20 - 0:30)
-* **Google Flow Image Prompt:** 2D clean animation style, 9:16 aspect ratio, flat cel shading. Newsroom bullpen. Miles, a skinny nervous bull producer holding a clipboard and a glowing digital scanner labeled "VIBE-RISK 9000", pointing it at Cinnamon Champagne. Cinnamon is a sassy red-blazer cow reporter holding a smoldering stick of palo santo and a stack of colorful gratitude cards. Background shows buzzing computer monitors showing stock tickers. (Character ref: political reporter.jpg style).
-* **Camera Direction:** Wide shot, panning quickly left-to-right as Miles thrusts the clipboard forward.
+* **Google Flow Image Prompt:** 2D clean animation style, 9:16 aspect ratio, flat cel shading. Newsroom bullpen. Isaac, a skinny nervous bull producer holding a clipboard and a glowing digital scanner labeled "VIBE-RISK 9000", pointing it at Cinnamon Champagne. Cinnamon is a sassy red-blazer cow reporter holding a smoldering stick of palo santo and a stack of colorful gratitude cards. Background shows buzzing computer monitors showing stock tickers. (Character ref: political reporter.jpg style).
+* **Camera Direction:** Wide shot, panning quickly left-to-right as Isaac thrusts the clipboard forward.
 * **Dialogue:**
-  * **MILES:** "Cinnamon! The dopamine metrics are crashing! Your lavender diffuser just tripped the secondary sprinkler system!"
-  * **CINNAMON:** "That’s not a metric crash, Miles, that’s my aura clearing the newsroom of corporate toxicity!"
+  * **ISAAC:** "Cinnamon! The dopamine metrics are crashing! Your lavender diffuser just tripped the secondary sprinkler system!"
+  * **CINNAMON:** "That’s not a metric crash, Isaac, that’s my aura clearing the newsroom of corporate toxicity!"
 
 ---
 
@@ -68,7 +68,7 @@ No matching BTS draft found in folder. Rely on general newsroom dynamics.
 ---
 
 #### Clip 6: Hallway Fallout / Slammed Door (0:50 - 1:00)
-* **Google Flow Image Prompt:** 2D clean animation style, 9:16 aspect ratio, flat cel shading. Thaddeus standing outside his office door. Rain from the ceiling fire sprinklers is soaking his flat-top head. Miles is standing next to him covered in wet paper spreadsheets. Thaddeus slams his office door shut so hard the glass pane rattles, leaving a puff of smoke.
+* **Google Flow Image Prompt:** 2D clean animation style, 9:16 aspect ratio, flat cel shading. Thaddeus standing outside his office door. Rain from the ceiling fire sprinklers is soaking his flat-top head. Isaac is standing next to him covered in wet paper spreadsheets. Thaddeus slams his office door shut so hard the glass pane rattles, leaving a puff of smoke.
 * **Camera Direction:** Medium shot, static frame as Thaddeus steps inside and slams the door shut in slow motion.
 * **Dialogue:**
   * **THADDEUS:** "That’s it! Next person who mentions TikTok, gold bullion, or House of Lords gets assigned to the 3 AM weather shift with Sunshine!"
@@ -103,7 +103,7 @@ SUBJECT:   BRAIN-ROT COMPLIANCE, GOLD HOARDING & TIKTOK DANCING
 1. TIKTOK DOOMSCROLLING BAN:
    Effective immediately, all staff are prohibited from scrolling 
    TikTok while on air. Following the EU’s €1.9B fine against the 
-   platform for "addictive features," Producer Miles logged a 410% 
+   platform for "addictive features," Producer Isaac logged a 410% 
    spike in newsroom brain-rot. If I catch Skip doing another 
    viral dance during the Ebola outbreak broadcast, he will be 
    reassigned to overnight agricultural weather.
@@ -120,7 +120,7 @@ SUBJECT:   BRAIN-ROT COMPLIANCE, GOLD HOARDING & TIKTOK DANCING
 
 4. MORALE RITUAL CESSATION:
    Cinnamon’s "Gratitude Palo Santo" is hereby BANNED. It set off 
-   the ceiling sprinklers and ruined Miles’ 14-page vibe-risk matrix.
+   the ceiling sprinklers and ruined Isaac’ 14-page vibe-risk matrix.
 
 GET BACK TO WORK. WE HAVE A BROADCAST AT FIVE.
 

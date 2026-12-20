@@ -15,7 +15,7 @@
 ﻿COWRENT AFFAIRS | NOVEMBER 17–20, 2026
 Cowrent Affairs — The Hot Seat & the Cold Open
 November 17–20, 2026
-Episode context: Pete Hegseth is Cowrent Affairs’ featured interview guest for the week. Tiffany is delighted: her welcome is warm, her patriotic enthusiasm unmistakable, and her questions invite the confident, plainspoken exchange she came for. Valhalla sees an opportunity to test the secretary’s arguments rather than admire their delivery. Eight self-contained featured clips present selected exchanges through host setups, punchy guest responses and character-driven closing lines. The posts introduce each released clip and the guest’s visit to Cowrent Affairs. Hegseth speaks as an unapologetically proud veteran, not a cautious panelist. The hosts do not address each other in their promos or introductory posts; their ideological collision explodes in the accompanying bickering. Behind the scenes, Cinnamon’s unauthorized copier-vendor perks become a battle over guest access while Miles tries to keep the interview edit out of the hosts’ continuing contest to own the last word.
+Episode context: Pete Hegseth is Cowrent Affairs’ featured interview guest for the week. Tiffany is delighted: her welcome is warm, her patriotic enthusiasm unmistakable, and her questions invite the confident, plainspoken exchange she came for. Valhalla sees an opportunity to test the secretary’s arguments rather than admire their delivery. Eight self-contained featured clips present selected exchanges through host setups, punchy guest responses and character-driven closing lines. The posts introduce each released clip and the guest’s visit to Cowrent Affairs. Hegseth speaks as an unapologetically proud veteran, not a cautious panelist. The hosts do not address each other in their promos or introductory posts; their ideological collision explodes in the accompanying bickering. Behind the scenes, Cinnamon’s unauthorized copier-vendor perks become a battle over guest access while Isaac tries to keep the interview edit out of the hosts’ continuing contest to own the last word.
 Interview format: Each featured clip totals 120–130 spoken words across a host setup, a Hegseth response and a closing point. The intro post supplies a separate comic premise and context—not the video repeated in writing. Bickering follows the specific guest response and escalates the hosts’ opposing interpretations.
 Tuesday, November 17, 2026 — The Flag and the Orders
 Tiffany — Introductory X post
@@ -68,11 +68,11 @@ Here is the complete 3-post publishing package tailored for the MOO19 News / Cow
 ---
 
 #### **CLIP 3: Newsroom Bullpen (0:20 - 0:30)**
-* **Google Flow Prompt:** 2D cartoon animation, 9:16 vertical video. A hyper-analytical male cow producer named Miles holds a high-tech digital clipboard showing charts labeled 'Vibe-Risk Score'. Sassy red-blazer cow reporter Cinnamon Champagne (political reporter.jpg) steps into frame holding an artisanal oat-milk latte supplied by a sleek copier machine. Flat cel-shaded style, vibrant colors.
-* **Camera Directions:** Medium split-focus shot, camera tilts down from Miles’ complex chart to Cinnamon sipping her latte nonchalantly.
+* **Google Flow Prompt:** 2D cartoon animation, 9:16 vertical video. A hyper-analytical male cow producer named Isaac holds a high-tech digital clipboard showing charts labeled 'Vibe-Risk Score'. Sassy red-blazer cow reporter Cinnamon Champagne (political reporter.jpg) steps into frame holding an artisanal oat-milk latte supplied by a sleek copier machine. Flat cel-shaded style, vibrant colors.
+* **Camera Directions:** Medium split-focus shot, camera tilts down from Isaac’ complex chart to Cinnamon sipping her latte nonchalantly.
 * **Dialogue:**
-  * **Miles:** "Cinnamon, your unauthorized copier-vendor perks just spiked our brand compliance risk index by 42 percent!"
-  * **Cinnamon:** "Miles, honey, the copier vendor gave us organic bean-to-cup lattes. That’s not a compliance breach, that’s workplace justice."
+  * **Isaac:** "Cinnamon, your unauthorized copier-vendor perks just spiked our brand compliance risk index by 42 percent!"
+  * **Cinnamon:** "Isaac, honey, the copier vendor gave us organic bean-to-cup lattes. That’s not a compliance breach, that’s workplace justice."
 
 ---
 
@@ -140,7 +140,7 @@ SUBJECT:   GUEST PROTOCOLS & UNAUTHORIZED VENDOR CORRUPTION
    Cinnamon Champagne is hereby banned from negotiating equipment leases. 
    We leased a mid-range document scanner, NOT an artisanal espresso 
    bar masquerading as a printer. The high-risk spreadsheet scores generated 
-   by Miles are creating unnecessary anxiety in the bullpen. 
+   by Isaac are creating unnecessary anxiety in the bullpen. 
 
 3. EDITORIAL POLICY:
    We report the news. We do not litigate every backyard barbecue in 

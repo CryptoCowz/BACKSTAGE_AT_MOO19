@@ -16,7 +16,7 @@
 “Five Days, Forty-Seven Grievances & a Ballot Box”
 Episode dates: October 17–19, 2026
 Episode context: The country is running two opposite errands at once: trying to grieve and make sense of a devastating school shooting in Bend, Oregon, while Washington runs another personality-speed trial for the cameras. A five-day press-secretary tenure has already become a political unit of measurement. Rumors about who controls the White House have turned into a loyalty recital. Protest organizers are repackaging outrage as voter logistics, ICE is chasing a numbers target it insists is not a quota, and the refugee program is being asked to explain why its narrow front door is marked for one preferred group. Tiffany wants a country that can protect people, enforce laws, and still tell the truth about its machinery. Valhalla wants every glossy official story held up to the light until the seams start arguing back.
-Continuing secondary storyline: The Five-Day Review Board. After watching a White House spokesperson last five days, Thaddeus announces that every newsroom role will now be “acting” until it survives one workweek. Cinnamon promptly prints herself a badge reading Acting Senior Acting Assistant. Miles builds a stability matrix with 47 tabs, one for each unsigned grievance found in the Spokesbox. The Spokesbox itself has now served longer than several political careers, which makes it insufferably smug despite being made of cereal packaging.
+Continuing secondary storyline: The Five-Day Review Board. After watching a White House spokesperson last five days, Thaddeus announces that every newsroom role will now be “acting” until it survives one workweek. Cinnamon promptly prints herself a badge reading Acting Senior Acting Assistant. Isaac builds a stability matrix with 47 tabs, one for each unsigned grievance found in the Spokesbox. The Spokesbox itself has now served longer than several political careers, which makes it insufferably smug despite being made of cereal packaging.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Saturday, October 17, 2026 — Chapter One: The Locked Door and the Revolving Podium
 Tiffany — Introductory X post
@@ -64,12 +64,12 @@ Here is the complete 3-column Instagram grid package for **MOO19 News / Cowrent 
 ---
 
 #### **CLIP 3: Newsroom Bullpen**
-* **Google Flow Prompt:** Clean bold 2D cartoon animation, flat cel shading, black outlines. Cinnamon Champagne (political reporter.jpg), sassy red-blazer cow reporter wearing a hand-drawn badge reading "ACTING SENIOR ACTING ASSISTANT", proudly waves a rose-quartz crystal at Miles, a hyper-analytical bull producer who is buried underneath an collapsing tower of 47 printed spreadsheet pages. Vertical 9:16 framing.
-* **Character Tag:** Cinnamon Champagne (political reporter.jpg), Miles
-* **Camera Directions:** Dynamic whip-pan starting close on Cinnamon's badge, panning down to reveal Miles sweating behind his laptop screen.
+* **Google Flow Prompt:** Clean bold 2D cartoon animation, flat cel shading, black outlines. Cinnamon Champagne (political reporter.jpg), sassy red-blazer cow reporter wearing a hand-drawn badge reading "ACTING SENIOR ACTING ASSISTANT", proudly waves a rose-quartz crystal at Isaac, a hyper-analytical bull producer who is buried underneath an collapsing tower of 47 printed spreadsheet pages. Vertical 9:16 framing.
+* **Character Tag:** Cinnamon Champagne (political reporter.jpg), Isaac
+* **Camera Directions:** Dynamic whip-pan starting close on Cinnamon's badge, panning down to reveal Isaac sweating behind his laptop screen.
 * **Dialogue:**
-  **Miles:** "Your vibe-risk score is plummeting! There are 47 unsigned grievances in the Spokesbox tab!"
-  **Cinnamon:** "Hold on, Miles. I'm cleansing your spreadsheet with positive intention and my new Acting-Assistant authority!"
+  **Isaac:** "Your vibe-risk score is plummeting! There are 47 unsigned grievances in the Spokesbox tab!"
+  **Cinnamon:** "Hold on, Isaac. I'm cleansing your spreadsheet with positive intention and my new Acting-Assistant authority!"
 
 ---
 
@@ -94,8 +94,8 @@ Here is the complete 3-column Instagram grid package for **MOO19 News / Cowrent 
 ---
 
 #### **CLIP 6: Hallway Fallout / Slammed Door**
-* **Google Flow Prompt:** Clean bold 2D cartoon animation, flat cel shading, black outlines. Thaddeus (Jonah.jpg) slams his office door, causing shockwaves that overturn the cardboard "SPOKESBOX" on its pedestal. 47 yellow grievance slips explode into the air and rain down over Miles, Cinnamon, and Sunshine the goth weather girl. Vertical 9:16 framing.
-* **Character Tag:** Thaddeus (Jonah.jpg), Miles, Cinnamon Champagne (political reporter.jpg), Sunshine Innocent Nimbus (weather_v2.jpg)
+* **Google Flow Prompt:** Clean bold 2D cartoon animation, flat cel shading, black outlines. Thaddeus (Jonah.jpg) slams his office door, causing shockwaves that overturn the cardboard "SPOKESBOX" on its pedestal. 47 yellow grievance slips explode into the air and rain down over Isaac, Cinnamon, and Sunshine the goth weather girl. Vertical 9:16 framing.
+* **Character Tag:** Thaddeus (Jonah.jpg), Isaac, Cinnamon Champagne (political reporter.jpg), Sunshine Innocent Nimbus (weather_v2.jpg)
 * **Camera Directions:** High-angle wide shot, quick camera drop tilt tracking the falling grievance slips to the floor.
 * **Dialogue:**
   **Thaddeus (O.S.):** "WHO TOUCHED THE SPOKESBOX?! THAT CARDBOARD BOX HAS MORE TENURE THAN THE ENTIRE CABINET!"
@@ -142,7 +142,7 @@ roles in this newsroom are hereby designated as "ACTING."
 Your position will automatically expire every five (5) days. To maintain 
 your status, you must survive 120 consecutive hours without:
    a) Triggering a multi-department shouting match in the hallway.
-   b) Causing Miles’ Vibe-Risk Spreadsheet to exceed redline thresholds.
+   b) Causing Isaac’ Vibe-Risk Spreadsheet to exceed redline thresholds.
    c) Attempting to host a press briefing using a cereal box.
 
 3. THE "SPOKESBOX" GRIEVANCE PROTOCOL

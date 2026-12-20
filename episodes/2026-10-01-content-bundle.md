@@ -17,7 +17,7 @@ Cowrent Affairs — “No Reply Thread Required”
 Episode dates: September 29–October 1, 2026
 Episode context: The reply threads are dark, so Tiffany and Valhalla have to land the hit on the first swing. This is a week of ambitious machines, private power, public infrastructure, border politics, and a capital city trying to turn one unconfirmed naming report into a national blood sport. Tiffany makes the case for competence, sovereignty, work, and American nerve. Valhalla asks who pays, who gets heard, and why every institution now thinks a press release counts as a conscience.
 Format for this episode: Six standalone packages only—one decisive introductory X post and one naturally speakable 30-second video each for Tiffany and Valhalla every day. No bicker threads. The posts carry a complete, provocative point of view on their own rather than serving as a setup for a reply chain.
-Continuing secondary storyline: The Seating Chart Cold War becomes the Hotline War. With the newsroom’s usual argument loop gone quiet, Cinnamon starts a listener voicemail line called THE PEOPLE’S COMPLAINT DEPARTMENT. Miles creates an approval grid for every message. Thaddeus disconnects the phone, then discovers the office landline is forwarding every complaint to his desk. The accidental hotline becomes the only thing anyone in the building agrees is working.
+Continuing secondary storyline: The Seating Chart Cold War becomes the Hotline War. With the newsroom’s usual argument loop gone quiet, Cinnamon starts a listener voicemail line called THE PEOPLE’S COMPLAINT DEPARTMENT. Isaac creates an approval grid for every message. Thaddeus disconnects the phone, then discovers the office landline is forwarding every complaint to his desk. The accidental hotline becomes the only thing anyone in the building agrees is working.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Tuesday, September 29, 2026 — Chapter One: The Future Needs a Flight Plan
 Tiffany — Introductory X post
@@ -33,7 +33,7 @@ Valhalla — 30-second video script
 Nvidia says it has built an open platform to put boundaries around AI agents—software that can make decisions, use tools, and occasionally give everyone the warm feeling of a Roomba applying for a management job. Fine. Guardrails are better than vibes.
 But this is still a company product, not a public law, a government rule, or proof that AI risk has been solved. On the same day, Nvidia’s board expanded its share-repurchase authorization by $150 billion. That is corporate power in one neat package: safety architecture for the machines, financial architecture for the shareholders, and the public told to admire the innovation from behind the glass. The question is not whether we build AI. The question is whether democracy gets an admin password.
 Possible highlight for behind the scenes
-Cinnamon opens THE PEOPLE’S COMPLAINT DEPARTMENT with a toy space helmet and a red hotline phone. Miles refuses to approve the greeting until every caller selects a jurisdiction. Thaddeus picks up the handset, hears three simultaneous complaints about printer toner, and says, “Congratulations. You invented Congress with worse hold music.”
+Cinnamon opens THE PEOPLE’S COMPLAINT DEPARTMENT with a toy space helmet and a red hotline phone. Isaac refuses to approve the greeting until every caller selects a jurisdiction. Thaddeus picks up the handset, hears three simultaneous complaints about printer toner, and says, “Congratulations. You invented Congress with worse hold music.”
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Wednesday, September 30, 2026 — Chapter Two: Ore, Air, and the Fine Print
 Tiffany — Introductory X post
@@ -50,10 +50,10 @@ Here is the complete 3-post publishing package for today's **MOO19 News / Cowren
 #### Reel Script: "The Hotline & The Hard Launch"
 
 **CLIP 1: THADDEUS’ CORNER OFFICE (10s)**
-* **Google Flow Video Prompt:** Clean 2D animated scene, 9:16 vertical, flat cel shading, bold black outlines. A broad, grumpy bull named Thaddeus (Jonah.jpg) with a flat-top head, lit cigar, powder blue shirt, and orange tie sits behind a cluttered mahogany desk. On his desk, a vintage red landline telephone rings incessantly despite its cord being visibly severed. Miles, a hyper-analytical producer cow in glasses, holds a clipboard spreadsheet.
+* **Google Flow Video Prompt:** Clean 2D animated scene, 9:16 vertical, flat cel shading, bold black outlines. A broad, grumpy bull named Thaddeus (Jonah.jpg) with a flat-top head, lit cigar, powder blue shirt, and orange tie sits behind a cluttered mahogany desk. On his desk, a vintage red landline telephone rings incessantly despite its cord being visibly severed. Isaac, a hyper-analytical producer cow in glasses, holds a clipboard spreadsheet.
 * **Camera:** Slow push-in on Thaddeus’ twitching eye as the red phone rings.
-* **Thaddeus (Jonah.jpg):** "Miles, why is the red plastic relic screaming at me when the wire is physically hanging in two pieces?!"
-* **Miles:** "Cinnamon set up the 'People’s Complaint Department.' The system automatically auto-forwarded every unread vibe-risk call directly to your extension."
+* **Thaddeus (Jonah.jpg):** "Isaac, why is the red plastic relic screaming at me when the wire is physically hanging in two pieces?!"
+* **Isaac:** "Cinnamon set up the 'People’s Complaint Department.' The system automatically auto-forwarded every unread vibe-risk call directly to your extension."
 
 **CLIP 2: STATION HALLWAY WALK-AND-TALK (10s)**
 * **Google Flow Video Prompt:** 2D animation, tracking medium shot moving backward down a bustling television studio hallway. Tiffany Rees-Moog (R_exp2.jpg), a sharp conservative blonde cow with gold hoops and cross necklace, walks beside Valhalla Spiker (valhalla2k.jpg), an afro bull in a charcoal blazer and bead choker.
@@ -62,10 +62,10 @@ Here is the complete 3-post publishing package for today's **MOO19 News / Cowren
 * **Valhalla (valhalla2k.jpg):** "It’s hardware falling from the sky while Nvidia writes a $150 billion Wall Street payout ticket. Private risk, public splash zone."
 
 **CLIP 3: NEWSROOM BULLPEN (10s)**
-* **Google Flow Video Prompt:** Newsroom floor background, 2D flat style. Cinnamon Champagne (political reporter.jpg), a sassy red-blazer cow wearing a plastic silver toy space helmet, speaks energetically into a handheld voicemail recorder while Miles points frantically at a large workflow grid board labeled "JURISDICTION RISK MATRIX".
-* **Camera:** Whip pan from Cinnamon to Miles’ micro-managed flow chart.
+* **Google Flow Video Prompt:** Newsroom floor background, 2D flat style. Cinnamon Champagne (political reporter.jpg), a sassy red-blazer cow wearing a plastic silver toy space helmet, speaks energetically into a handheld voicemail recorder while Isaac points frantically at a large workflow grid board labeled "JURISDICTION RISK MATRIX".
+* **Camera:** Whip pan from Cinnamon to Isaac’ micro-managed flow chart.
 * **Cinnamon (political reporter.jpg):** "Welcome to the People's Hotline! Caller three says the breakroom microwave smells like burnt grass!"
-* **Miles:** "Invalid! That caller didn't select an administrative jurisdiction before complaining!"
+* **Isaac:** "Invalid! That caller didn't select an administrative jurisdiction before complaining!"
 
 **CLIP 4: MOO19 ANCHOR DESK (10s)**
 * **Google Flow Video Prompt:** Studio news desk setting. Skip Zinfandel (NEWSCASTER_v2.jpg), a smug bull anchor with a giant pompadour and purple tie, checks his reflection in a handheld golf club head. Beside him, Noelle Piper Grace (CO ANCHOR.jpg), a glamorous blonde cow in a green dress and pearl necklace, smiles blankly at the teleprompter.
@@ -119,7 +119,7 @@ To clarify recent newsroom confusion:
 2. Forwarding caller complaints regarding breakroom toner, 
    SpaceX engine telemetry, or Nvidia share buybacks directly 
    to my landline is a fireable offense.
-3. Miles' 14-page "Jurisdiction Approval Matrix" for caller 
+3. Isaac' 14-page "Jurisdiction Approval Matrix" for caller 
    complaints has been used to light my afternoon cigar.
 
 If I hear one more voicemail asking whether "Super Intelligence" 
@@ -138,7 +138,7 @@ Editor-in-Chief, MOO19 / Cowrent Affairs
 #### Instagram Caption
 > **FROM THE DESK OF THADDEUS:** The complaint hotline is officially decommissioned (or until the landline stops forwarding to the corner office). 📄✍️
 > 
-> Drop your grievances in the comments below—Miles promises to process them through the 14-page approval grid.
+> Drop your grievances in the comments below—Isaac promises to process them through the 14-page approval grid.
 > 
 > #MOO19News # CowrentAffairs #BehindTheScenes #OfficeMemo #PastureUniverse #Animation #Satire
 

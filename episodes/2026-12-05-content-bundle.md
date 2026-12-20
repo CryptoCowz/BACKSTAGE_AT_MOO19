@@ -23,17 +23,17 @@ Here is the complete 3-post Instagram publishing package for **MOO19 News / Cowr
 ### COLUMN 1: 60-SECOND EPISODE REEL (9:16 Vertical Video — 1080x1920)
 
 **Episode Title:** *Lost Our Marbles (And Our AI)*  
-**Main Theme:** Thaddeus replaces the newsroom’s expensive AI metrics dashboard with a Gambia-inspired marble-in-a-drum voting system, sending Miles into a panic while Tiffany and Valhalla turn high-tech geopolitics into a mudslinging match.
+**Main Theme:** Thaddeus replaces the newsroom’s expensive AI metrics dashboard with a Gambia-inspired marble-in-a-drum voting system, sending Isaac into a panic while Tiffany and Valhalla turn high-tech geopolitics into a mudslinging match.
 
 ---
 
 #### **CLIP 1: Thaddeus’ Corner Office** (0:00–0:10)
-* **Google Flow Image Prompt:** 2D cartoon animation style, flat cel-shading, bold black outlines. Interior of a cluttered Editor-in-Chief office. Thaddeus, a grumpy bull with a flat-top head, powder blue dress shirt, orange tie, lit cigar, violently dumping a velvet bag of multicolored glass marbles onto a mahogany desk. Miles, a hyper-analytical thin bull in glasses with a clipboard, gasping in utter horror. 9:16 vertical frame.
-* **Character Tags:** `Thaddeus (Jonah.jpg)`, `Miles`
+* **Google Flow Image Prompt:** 2D cartoon animation style, flat cel-shading, bold black outlines. Interior of a cluttered Editor-in-Chief office. Thaddeus, a grumpy bull with a flat-top head, powder blue dress shirt, orange tie, lit cigar, violently dumping a velvet bag of multicolored glass marbles onto a mahogany desk. Isaac, a hyper-analytical thin bull in glasses with a clipboard, gasping in utter horror. 9:16 vertical frame.
+* **Character Tags:** `Thaddeus (Jonah.jpg)`, `Isaac`
 * **Camera:** Medium shot, slight low-angle push-in on Thaddeus as the marbles scatter everywhere.
 * **Dialogue:**  
-  * **THADDEUS:** *(Chomping cigar)* “Miles, cancel the sixty-grand AI sentiment software! Gambia’s been voting with marbles in tin drums for fifty years, and by God, that’s how we’re picking story leads today!”  
-  * **MILES:** *(Hyperventilating)* “Sir! Our algorithm predicted a 4.2% drop in pasture vibe-score if we don't cover the Strait of Hormuz jet shootdown first!”
+  * **THADDEUS:** *(Chomping cigar)* “Isaac, cancel the sixty-grand AI sentiment software! Gambia’s been voting with marbles in tin drums for fifty years, and by God, that’s how we’re picking story leads today!”  
+  * **ISAAC:** *(Hyperventilating)* “Sir! Our algorithm predicted a 4.2% drop in pasture vibe-score if we don't cover the Strait of Hormuz jet shootdown first!”
 
 ---
 
@@ -48,12 +48,12 @@ Here is the complete 3-post Instagram publishing package for **MOO19 News / Cowr
 ---
 
 #### **CLIP 3: Newsroom Bullpen** (0:20–0:30)
-* **Google Flow Image Prompt:** 2D cartoon animation style, flat cel-shading. Busy newsroom bullpen floor. Cinnamon Champagne, a red-blazer cow reporter, holding a galvanized metal trash bucket labeled ‘GRATITUDE BUCKET’. Miles frantically drawing a scatter-plot matrix on a whiteboard, surrounded by stray marbles on the floor. 9:16 vertical frame.
-* **Character Tags:** `Cinnamon Champagne (political reporter.jpg)`, `Miles`
-* **Camera:** Quick pan from Miles’ frantic math scribbles over to Cinnamon handing a marble to a bewildered newsroom staffer.
+* **Google Flow Image Prompt:** 2D cartoon animation style, flat cel-shading. Busy newsroom bullpen floor. Cinnamon Champagne, a red-blazer cow reporter, holding a galvanized metal trash bucket labeled ‘GRATITUDE BUCKET’. Isaac frantically drawing a scatter-plot matrix on a whiteboard, surrounded by stray marbles on the floor. 9:16 vertical frame.
+* **Character Tags:** `Cinnamon Champagne (political reporter.jpg)`, `Isaac`
+* **Camera:** Quick pan from Isaac’ frantic math scribbles over to Cinnamon handing a marble to a bewildered newsroom staffer.
 * **Dialogue:**  
   * **CINNAMON:** “Drop a blue marble in the bucket if Luigi Mangione’s 25-year sentence request brings your inner spirit peace!”  
-  * **MILES:** *(Screaming)* “Stop touching the voting units! That bucket is reserved for tracking US Military firing squad metrics!”
+  * **ISAAC:** *(Screaming)* “Stop touching the voting units! That bucket is reserved for tracking US Military firing squad metrics!”
 
 ---
 
@@ -115,7 +115,7 @@ DATE:        October 24, 2025
 SUBJECT:     MANDATORY TRANSITION TO MARBLE-BASED EDITORIAL VOTING
 ===========================================================
 
-Effective immediately, we are canceling Miles’ $85,000/month 
+Effective immediately, we are canceling Isaac’ $85,000/month 
 Predictive AI Story Metrics Software. 
 
 Inspired by Gambia’s 50-year-old marble voting system, all future 

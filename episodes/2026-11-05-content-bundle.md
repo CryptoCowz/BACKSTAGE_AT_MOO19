@@ -17,7 +17,7 @@
 
 Cowrent Affairs — Majority Rules, Office Revolts
 November 5–7, 2026
-Episode context: The election-night scoreboard has become a governing problem: Democrats have won both chambers of Congress and broken Republican strongholds, but the incoming Congress does not take office until January. Valhalla considers every new result a personal invitation to become less tolerable. Tiffany refuses to mistake defeat for ideological surrender. In the newsroom, Thaddeus introduces a ban on partisan celebration fees after Cinnamon’s MANDATE mug inspires a victory surcharge. Miles is assigned to enforce neutrality, which immediately becomes the least neutral job in the building.
+Episode context: The election-night scoreboard has become a governing problem: Democrats have won both chambers of Congress and broken Republican strongholds, but the incoming Congress does not take office until January. Valhalla considers every new result a personal invitation to become less tolerable. Tiffany refuses to mistake defeat for ideological surrender. In the newsroom, Thaddeus introduces a ban on partisan celebration fees after Cinnamon’s MANDATE mug inspires a victory surcharge. Isaac is assigned to enforce neutrality, which immediately becomes the least neutral job in the building.
 Thursday, November 5, 2026 — The Concession and the Collection Notice
 Tiffany — Introductory X post
 Post time: Thursday, November 5, 2026, 3:00 PM local time
@@ -70,12 +70,12 @@ Here is the complete 3-post publishing package for the **MOO19 News / Cowrent Af
 ---
 
 #### **CLIP 3: Newsroom Bullpen (0:20 - 0:30)**
-* **Google Flow Prompt:** 2D animation, flat cel shading, bold black outlines. 9:16 vertical frame. Open newsroom bullpen floor. Miles, an anxious hyper-analytical producer holding a glowing digital tablet with charts and spreadsheets, steps between Cinnamon Champagne (political reporter.jpg), a sassy red-blazer cow holding a oversized red "MANDATE" mug, and a desk decorated with partisan confetti. Miles nervously waves a measuring tape labeled "NEUTRALITY ZONE".
-* **Character Reference Tags:** `Miles`, `Cinnamon Champagne (political reporter.jpg)`
-* **Camera Directions:** Quick whip-pan from Cinnamon’s mug to Miles' glowing tablet screen showing a spiking "Vibe-Risk Score" graph.
+* **Google Flow Prompt:** 2D animation, flat cel shading, bold black outlines. 9:16 vertical frame. Open newsroom bullpen floor. Isaac, an anxious hyper-analytical producer holding a glowing digital tablet with charts and spreadsheets, steps between Cinnamon Champagne (political reporter.jpg), a sassy red-blazer cow holding a oversized red "MANDATE" mug, and a desk decorated with partisan confetti. Isaac nervously waves a measuring tape labeled "NEUTRALITY ZONE".
+* **Character Reference Tags:** `Isaac`, `Cinnamon Champagne (political reporter.jpg)`
+* **Camera Directions:** Quick whip-pan from Cinnamon’s mug to Isaac' glowing tablet screen showing a spiking "Vibe-Risk Score" graph.
 * **Dialogue / Audio:**
-  * **Cinnamon:** "It’s not a partisan fee, Miles! It’s an ideological adjustment tax for mandatory morale calibration!"
-  * **Miles:** *(Sweating, hyperventilating)* "Your mug is generating a 94% Vibe-Risk Spike! Thaddeus will have my spreadsheets burned!"
+  * **Cinnamon:** "It’s not a partisan fee, Isaac! It’s an ideological adjustment tax for mandatory morale calibration!"
+  * **Isaac:** *(Sweating, hyperventilating)* "Your mug is generating a 94% Vibe-Risk Spike! Thaddeus will have my spreadsheets burned!"
 
 ---
 
@@ -100,9 +100,9 @@ Here is the complete 3-post publishing package for the **MOO19 News / Cowrent Af
 ---
 
 #### **CLIP 6: Hallway Fallout / Slammed Door (0:50 - 1:00)**
-* **Google Flow Prompt:** 2D animation, flat cel shading, bold black outlines. 9:16 vertical frame. Outside Thaddeus' corner office glass doors. Thaddeus storms out, throws a stack of neutrality compliance spreadsheets into the air, sparks flying from his lit cigar, and slams his heavy wooden door shut. The door glass shatters slightly; Miles catches a falling piece of paper while looking terrified.
-* **Character Reference Tags:** `Thaddeus (Jonah.jpg)`, `Miles`
-* **Camera Directions:** Wide shot, shaking camera effect on door slam, slow vertical drop down to Miles holding a single paper.
+* **Google Flow Prompt:** 2D animation, flat cel shading, bold black outlines. 9:16 vertical frame. Outside Thaddeus' corner office glass doors. Thaddeus storms out, throws a stack of neutrality compliance spreadsheets into the air, sparks flying from his lit cigar, and slams his heavy wooden door shut. The door glass shatters slightly; Isaac catches a falling piece of paper while looking terrified.
+* **Character Reference Tags:** `Thaddeus (Jonah.jpg)`, `Isaac`
+* **Camera Directions:** Wide shot, shaking camera effect on door slam, slow vertical drop down to Isaac holding a single paper.
 * **Dialogue / Audio:**
   * **Thaddeus:** *(Yelling from behind slammed door)* "EVERYONE BACK TO WORK OR I’s REPLACING THE ENTIRE NEWSROOM WITH AUTOMATED WEATHER BOTS!"
   * **SFX:** *(Glass cracking sound, heavy door THUD, dramatic synth sting finish)*
@@ -112,7 +112,7 @@ Here is the complete 3-post publishing package for the **MOO19 News / Cowrent Af
 #### **CAPTION & HASHTAGS (Reel)**
 > The election results are in, the gavels are changing hands in January, and the MOO19 newsroom has officially descended into an unsanctioned surcharge war. 🐮⚖️ 
 > 
-> While Tiffany defends the administration’s backbone and Valhalla celebrates the fall of school vouchers in Texas, Thaddeus has deployed Miles to enforce "Absolute Neutrality"—which is currently going about as well as a bank collapse in Paraguay.
+> While Tiffany defends the administration’s backbone and Valhalla celebrates the fall of school vouchers in Texas, Thaddeus has deployed Isaac to enforce "Absolute Neutrality"—which is currently going about as well as a bank collapse in Paraguay.
 > 
 > Who's winning the post-election vibe war in your office? Drop your takes below! 👇
 > 
@@ -151,7 +151,7 @@ SUBJECT:   BAN ON PARTISAN VICTORY SURCHARGES & "MANDATE" DRINKWARE
    - Coffee in this building costs 50 cents. If you charge anyone 
      extra because their party lost a Senate seat or a governorship, 
      I will personally deduct it from your craft services budget.
-   - Miles has been appointed Neutrality Officer. Do not offer him 
+   - Isaac has been appointed Neutrality Officer. Do not offer him 
      a "Vibe-Risk Score" bribe to look the other way.
 
 3. We report on international airline hoaxes, European strikes, 
@@ -168,7 +168,7 @@ Editor-in-Chief, MOO19 News
 ```
 
 #### **CAPTION & HASHTAGS (Memo)**
-> Thaddeus has officially spoken. The "MANDATE" mug tax is dead, Miles is on high alert, and breakroom coffee is back to 50 cents (until further notice). ☕🚫
+> Thaddeus has officially spoken. The "MANDATE" mug tax is dead, Isaac is on high alert, and breakroom coffee is back to 50 cents (until further notice). ☕🚫
 > 
 > Tag that coworker who tries to charge you an emotional fee every time their political takes hit the headlines.
 > 

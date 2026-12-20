@@ -32,7 +32,7 @@ Here is your complete 3-column Instagram grid publishing package for **MOO19 New
 * **Camera Directions:** Medium close-up, Dutch angle, tracking slowly in as Thaddeus slams a heavy hoof onto his mahogany desk, sending paperclips and lit cigar ash flying.
 * **Google Flow Prompt:** 2D clean animated cel style, flat shading, bold outlines. Inside a cluttered 1970s broadcast executive office. A broad-shouldered grump bull with a flat-top head, wearing a powder blue button-down shirt and a crooked orange necktie, holding a glowing stubby cigar in his mouth, glaring angrily at a stack of wire printouts labeled "GERMAN RIOTS" and "WSJ DISMISSAL."
 * **Dialogue:**
-  **THADDEUS:** *(Barking through cigar)* "Germany is burning over grocery bills, Trump’s suing newspapers over birthday doodles, and my anchor desk is arguing over who gets to cover the golf tournament! Miles, get in here!"
+  **THADDEUS:** *(Barking through cigar)* "Germany is burning over grocery bills, Trump’s suing newspapers over birthday doodles, and my anchor desk is arguing over who gets to cover the golf tournament! Isaac, get in here!"
 
 ---
 
@@ -49,12 +49,12 @@ Here is your complete 3-column Instagram grid publishing package for **MOO19 New
 
 #### **Clip 3: Newsroom Bullpen (Metrics vs. Mood War)**
 * **Duration:** 0:20 - 0:30 (10s)
-* **Character Reference:** `Miles`, `Cinnamon Champagne (political reporter.jpg)`
-* **Camera Directions:** Whip pan from Miles holding a chaotic bar chart clipboard to Cinnamon slapping a giant bright-pink "Vibe Check" sticker directly over his data points.
+* **Character Reference:** `Isaac`, `Cinnamon Champagne (political reporter.jpg)`
+* **Camera Directions:** Whip pan from Isaac holding a chaotic bar chart clipboard to Cinnamon slapping a giant bright-pink "Vibe Check" sticker directly over his data points.
 * **Google Flow Prompt:** 2D clean animated cel style, bustling newsroom bullpen background. A skinny, hyper-analytical nerd bull with thick spectacles clutching spreadsheets, while a stylish red-blazer cow reporter aggressively sticks a smiling cartoon sun sticker onto his dry-erase board.
 * **Dialogue:**
-  **MILES:** "Our algorithm says viewer retention spikes 14% if we call the Frankfurt cost-of-living rallies a 'spicy economic kerfuffle'!"
-  **CINNAMON:** "Miles! Hundreds of thousands are marching in New Delhi and Paris! The workers are drum-circle-vibing, and your spreadsheets lack soul!"
+  **ISAAC:** "Our algorithm says viewer retention spikes 14% if we call the Frankfurt cost-of-living rallies a 'spicy economic kerfuffle'!"
+  **CINNAMON:** "Isaac! Hundreds of thousands are marching in New Delhi and Paris! The workers are drum-circle-vibing, and your spreadsheets lack soul!"
 
 ---
 
@@ -82,12 +82,12 @@ Here is your complete 3-column Instagram grid publishing package for **MOO19 New
 
 #### **Clip 6: Hallway Fallout / Slammed Door**
 * **Duration:** 0:50 - 1:00 (10s)
-* **Character Reference:** `Thaddeus (Jonah.jpg)`, `Miles`
-* **Camera Directions:** Wide shot of Thaddeus’ corner office exterior door. Miles scurries out backward as the heavy frosted-glass door slams shut so hard the frame vibrates.
+* **Character Reference:** `Thaddeus (Jonah.jpg)`, `Isaac`
+* **Camera Directions:** Wide shot of Thaddeus’ corner office exterior door. Isaac scurries out backward as the heavy frosted-glass door slams shut so hard the frame vibrates.
 * **Google Flow Prompt:** 2D clean animated cel style, retro executive corridor. The heavy wooden door with gold lettering reading "THADDEUS - EDITOR IN CHIEF" slams shut, rattling the glass. Smoke rolls out from under the door frame.
 * **Dialogue:**
-  **THADDEUS:** *(Voice echoing behind closed door)* "I DON'T CARE ABOUT YOUR VIBE-METRICS, MILES! READ THE TELEX! WE ARE ON THE AIR IN FIVE SECONDS!"
-  **MILES:** *(Outside, trembling)* "Updating the stress-index score to critical..."
+  **THADDEUS:** *(Voice echoing behind closed door)* "I DON'T CARE ABOUT YOUR VIBE-METRICS, ISAAC! READ THE TELEX! WE ARE ON THE AIR IN FIVE SECONDS!"
+  **ISAAC:** *(Outside, trembling)* "Updating the stress-index score to critical..."
 
 ---
 
@@ -118,7 +118,7 @@ SUBJECT:   COVERAGE GUIDELINES FOR GLOBAL RIOTS & EXECUTIVE SUITS
 Effective immediately, the following rules apply to tonight’s feed:
 
 1. GERMAN PROTESTS vs. FRANCE MARCHES: Stop calling them "European 
-   Spring Breaks." Miles, delete your "Looting Metric Matrix." 
+   Spring Breaks." Isaac, delete your "Looting Metric Matrix." 
    We report costs-of-living, not shopping lists.
 
 2. TRUMP VS. WSJ SUIT: The lawsuit over the Epstein birthday book 
