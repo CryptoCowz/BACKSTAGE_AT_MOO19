@@ -140,7 +140,7 @@ To clarify several issues raised by the public today:
    test flight. Stop calling me to blame "cosmic alignment."
 2. Nvidia’s $150 Billion share buyback program is not something I 
    can reverse from my office.
-3. Isaac' 41-page "Jurisdiction & Vibe-Risk Approval Matrix" has 
+3. Isaac's 41-page "Jurisdiction & Vibe-Risk Approval Matrix" has 
    been recycled.
 
 We have news to report. Put down the toy space helmets, unplug the 

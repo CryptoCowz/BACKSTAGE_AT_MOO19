@@ -71,7 +71,7 @@ Here is the complete 3-post publishing package for the **MOO19 News / Cowrent Af
 #### Clip 3: Newsroom Bullpen (0:20 – 0:30)
 * **Google Flow Prompt:** `2D cartoon animation, 9:16 vertical video. Newsroom bullpen setting. Hyper-analytical human producer Isaac hyperventilating over a glowing tablet showing spreadsheets, while sassy red-blazer cow Cinnamon Champagne (political reporter.jpg) nonchalantly eats an oversized glazed croissant off a press badge lanyard.`
 * **Character Reference Tag:** `@Isaac_Producer` & `@Cinnamon_Champagne`
-* **Camera Directions:** Pan right from Isaac’ twitching eye to Cinnamon holding up a bakery box.
+* **Camera Directions:** Pan right from Isaac’s twitching eye to Cinnamon holding up a bakery box.
 * **Dialogue:**
   **ISAAC:** "The copier vendor’s pastry bribe boosted our department vibe-risk score by 42%! It's an illegal workflow perk!"
   **CINNAMON:** "It’s called a morale ritual, Isaac. If Xerox wants exclusive interview access, they pay in almond croissants."

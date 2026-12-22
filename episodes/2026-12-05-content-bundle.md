@@ -50,7 +50,7 @@ Here is the complete 3-post Instagram publishing package for **MOO19 News / Cowr
 #### **CLIP 3: Newsroom Bullpen** (0:20–0:30)
 * **Google Flow Image Prompt:** 2D cartoon animation style, flat cel-shading. Busy newsroom bullpen floor. Cinnamon Champagne, a red-blazer cow reporter, holding a galvanized metal trash bucket labeled ‘GRATITUDE BUCKET’. Isaac frantically drawing a scatter-plot matrix on a whiteboard, surrounded by stray marbles on the floor. 9:16 vertical frame.
 * **Character Tags:** `Cinnamon Champagne (political reporter.jpg)`, `Isaac`
-* **Camera:** Quick pan from Isaac’ frantic math scribbles over to Cinnamon handing a marble to a bewildered newsroom staffer.
+* **Camera:** Quick pan from Isaac’s frantic math scribbles over to Cinnamon handing a marble to a bewildered newsroom staffer.
 * **Dialogue:**  
   * **CINNAMON:** “Drop a blue marble in the bucket if Luigi Mangione’s 25-year sentence request brings your inner spirit peace!”  
   * **ISAAC:** *(Screaming)* “Stop touching the voting units! That bucket is reserved for tracking US Military firing squad metrics!”
@@ -115,7 +115,7 @@ DATE:        October 24, 2025
 SUBJECT:     MANDATORY TRANSITION TO MARBLE-BASED EDITORIAL VOTING
 ===========================================================
 
-Effective immediately, we are canceling Isaac’ $85,000/month 
+Effective immediately, we are canceling Isaac’s $85,000/month 
 Predictive AI Story Metrics Software. 
 
 Inspired by Gambia’s 50-year-old marble voting system, all future 

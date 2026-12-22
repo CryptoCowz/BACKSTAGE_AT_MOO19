@@ -176,7 +176,7 @@ Editor-in-Chief, MOO19
 **Caption:**
 INTERNAL MEMO: Effective immediately, permanent job security is officially extinct at MOO19 News. 📝🔥
 
-If federal press secretaries come with an expiration date shorter than a carton of milk, why shouldn't our newsroom? Swipe up to read Thaddeus' new administrative decree—and pray for Isaac' 47-tab grievance matrix.
+If federal press secretaries come with an expiration date shorter than a carton of milk, why shouldn't our newsroom? Swipe up to read Thaddeus' new administrative decree—and pray for Isaac's 47-tab grievance matrix.
 
 #MOO19News #NewsroomMemo #BehindTheScenes #WorkplaceSatire #CowrentAffairs #CorporateLife #SatireGram #ThePasture
 

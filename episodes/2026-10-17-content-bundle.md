@@ -142,7 +142,7 @@ roles in this newsroom are hereby designated as "ACTING."
 Your position will automatically expire every five (5) days. To maintain 
 your status, you must survive 120 consecutive hours without:
    a) Triggering a multi-department shouting match in the hallway.
-   b) Causing Isaac’ Vibe-Risk Spreadsheet to exceed redline thresholds.
+   b) Causing Isaac’s Vibe-Risk Spreadsheet to exceed redline thresholds.
    c) Attempting to host a press briefing using a cereal box.
 
 3. THE "SPOKESBOX" GRIEVANCE PROTOCOL

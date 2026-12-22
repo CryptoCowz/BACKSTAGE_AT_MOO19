@@ -52,7 +52,7 @@ Here is your complete 3-post publishing package for **MOO19 News / Cowrent Affai
 * **Google Flow Prompt:**  
   `A 9:16 vertical 2D cartoon animation inside a chaotic newsroom bullpen. Isaac, a hyper-analytical producer bull in glasses holding a digital tablet with bright red pie charts, argues with Cinnamon Champagne (political reporter.jpg), a sassy cow reporter in a red blazer holding a gratitude journal. Bold outlines, vibrant cel shading.`
 * **Character Tags:** `political reporter.jpg`, `Isaac`
-* **Camera Directions:** Over-the-shoulder shot from behind Isaac' tablet, whipping fast to face Cinnamon's expressive reaction.
+* **Camera Directions:** Over-the-shoulder shot from behind Isaac's tablet, whipping fast to face Cinnamon's expressive reaction.
 * **Dialogue:**  
   **ISAAC:** "The global market volatility index is up four points because thieves swiped thirty thousand bottles of Italian wine!"  
   **CINNAMON:** "Isaac, sweetie, those wine thieves engaged in hyper-localized wealth redistribution. I'm putting them on our gratitude board!"

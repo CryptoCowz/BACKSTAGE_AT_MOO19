@@ -68,7 +68,7 @@ President Trump installed Katie Zacharia as press secretary last week to replace
 #### Clip 3: Newsroom Bullpen — Metrics vs. Mood War (0:20–0:30)
 * **Google Flow Prompt:** Clean bold 2D cartoon animation, flat cel shading, black outlines, 9:16 vertical. Newsroom bullpen with glowing computer screens. Hyper-analytical producer Isaac, a frantic young bull with oversized glasses, points wildly at a glowing tablet displaying a "0% ERROR RATE / ZERO CLAIMS MADE" line graph. Beside him, sassy red-blazer cow reporter Cinnamon Champagne (political reporter.jpg) lovingly polishes the cardboard "Spokesbox" with a microfiber cloth and a mini podium mic attached to it.
 * **Character Tags:** Cinnamon Champagne (political reporter.jpg), Isaac
-* **Camera Directions:** Medium whip-pan from Isaac' glowing dashboard tablet over to Cinnamon hugging the cardboard Spokesbox.
+* **Camera Directions:** Medium whip-pan from Isaac's glowing dashboard tablet over to Cinnamon hugging the cardboard Spokesbox.
 * **Dialogue / SFX:**
   * **ISAAC:** "It has a zero-percent correction rate because it HASN'T SPOKEN A SINGLE WORD!"
   * **CINNAMON:** "It’s a values-driven communications model, Isaac. Respect the weaponized quiet."
@@ -147,7 +147,7 @@ SUBJECT:  BRIEFING SPEEDRUNS, FOREIGN POLICY PAUSES, & THE "SPOKESBOX"
 3. TERMINATION OF THE "SPOKESBOX" PROTOCOL.
    Effective immediately, staff grievances will NO LONGER be routed 
    through the recycled Cheerios box sitting outside studio B. I do not 
-   care if Isaac’ dashboard proves the box has a 100% correction rate. 
+   care if Isaac’s dashboard proves the box has a 100% correction rate. 
    Zero claims made equals zero accuracy—it just means the box has more 
    sense than this whole bullpen. Cinnamon, remove the miniature podium 
    mic from the cardboard flap before I shred it live on the 6 PM broadcast.

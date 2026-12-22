@@ -71,7 +71,7 @@ Here is the complete 3-post publishing package for the **MOO19 News / Cowrent Af
 #### Clip 3: Newsroom Bullpen (0:20–0:30)
 * **Google Flow Visual Prompt:** 9:16 vertical 2D cartoon animation. Busy newsroom bullpen. Isaac, a hyper-analytical producer, waves a massive 47-tab printout chart in front of Cinnamon Champagne (political reporter.jpg), a sassy red-blazer cow reporter. Cinnamon is wearing three stacked ID badges reading "Acting Senior Acting Assistant."
 * **Character Tags:** Isaac, Cinnamon Champagne (political reporter.jpg)
-* **Camera Directions:** Whip pan from Isaac’ twitching eye to Cinnamon adjusting her stack of badges.
+* **Camera Directions:** Whip pan from Isaac’s twitching eye to Cinnamon adjusting her stack of badges.
 * **Dialogue:**  
   **ISAAC:** "My stability matrix has 47 tabs! Tab 12 measures the vibe-risk score of this cereal box taking Skip’s job!"  
   **CINNAMON:** *(Snapping fingers)* "Honey, my badge says Acting Senior Acting Assistant. If I survive until Thursday, I get a parking spot!"
@@ -99,7 +99,7 @@ Here is the complete 3-post publishing package for the **MOO19 News / Cowrent Af
 ---
 
 #### Clip 6: Hallway Fallout / Slammed Door (0:50–1:00)
-* **Google Flow Visual Prompt:** 9:16 vertical 2D cartoon animation. Outside Thaddeus' office door. Thaddeus opens his door, hurls the clip-on-tie-wearing cereal Spokesbox straight into Isaac' face, smashing a stack of spreadsheets, and slams the heavy oak door shut. Smoke trails from his cigar.
+* **Google Flow Visual Prompt:** 9:16 vertical 2D cartoon animation. Outside Thaddeus' office door. Thaddeus opens his door, hurls the clip-on-tie-wearing cereal Spokesbox straight into Isaac's face, smashing a stack of spreadsheets, and slams the heavy oak door shut. Smoke trails from his cigar.
 * **Character Tags:** Thaddeus (Jonah.jpg), Isaac
 * **Camera Directions:** Wide shot down the corridor, static camera, ending on the violently shaking office door with a loud *SLAM* graphic overlay.
 * **Dialogue:**  
@@ -165,7 +165,7 @@ Get back to work.
 **Caption:**  
 INTERNAL LEAK: Thaddeus has officially placed the entire MOO19 Newsroom on 5-day probationary status. If the White House Press Podium can turn into a revolving door, nobody at Cowrent Affairs gets job security without earning it 120 hours at a time. 
 
-Swipe up to view Isaac’ 47-tab Grievance Matrix (if you dare). 📄📦
+Swipe up to view Isaac’s 47-tab Grievance Matrix (if you dare). 📄📦
 
 #MOO19News #CowrentAffairs #BehindTheScenes #WorkplaceSatire #Memo #ActingStatus #MediaSatire #CartoonArt
 

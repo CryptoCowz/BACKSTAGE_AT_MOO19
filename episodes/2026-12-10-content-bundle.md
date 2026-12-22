@@ -48,7 +48,7 @@ Here is the complete 3-post publishing package for **MOO19 News / Cowrent Affair
 #### **Clip 3: Newsroom Bullpen**
 * **Google Flow Prompt:** 2D animated cartoon newsroom. Hyper-analytical producer Isaac holding a glowing tablet next to a whiteboard full of absurd flowcharts labeled 'Vibe-Risk' and 'Gratitude ROI'. Sassy red-blazer cow reporter Cinnamon Champagne stands holding a plush 'gratitude pillow'.
 * **Character Reference:** Isaac, Cinnamon Champagne (political reporter.jpg)
-* **Camera Directions:** Quick whip-pan from Isaac' whiteboard to Cinnamon holding up the pillow.
+* **Camera Directions:** Quick whip-pan from Isaac's whiteboard to Cinnamon holding up the pillow.
 * **Dialogue:**
   **ISAAC:** "Our workflow algorithm indicates calling foreign leaders 'ungrateful' drops our demographic vibe-score by 14%!"
   **CINNAMON:** "Which is why I’ve initiated a team Gratitude Circle! Everyone hug the pillow and apologize to the Federal Reserve!"

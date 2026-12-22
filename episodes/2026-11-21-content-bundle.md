@@ -69,7 +69,7 @@ Pete Hegseth: I answer for decisions. I don't apologize for defending America. D
 #### CLIP 3: Newsroom Bullpen — The Metrics vs. Mood War (0:20–0:30)
 * **Google Flow Visual Prompt:** 9:16 vertical frame. Busy 2D animated newsroom bullpen. In foreground, Isaac—a twitchy, hyper-analytical producer bull in round glasses—frantically waves a 41-page paper matrix covered in red bar charts. In background, Cinnamon Champagne, a sassy red-blazer cow reporter (political reporter.jpg), stands beside a gleaming, over-the-top luxury espresso machine labeled "XEROX COPIER PERK VENDOR" while handing out artisanal donuts to production assistants. Mid-shot.
 * **Character Reference:** Cinnamon Champagne (political reporter.jpg), Isaac
-* **Camera Directions:** Whip-pan right from Isaac’ trembling spreadsheet to Cinnamon dramatically pouring milk foam into a gilded cup.
+* **Camera Directions:** Whip-pan right from Isaac’s trembling spreadsheet to Cinnamon dramatically pouring milk foam into a gilded cup.
 * **Dialogue:**
   > **ISAAC:** "Cinnamon! The copier vendor’s high-altitude roast is driving our studio anxiety metrics into the red zone!"
   > 
@@ -100,7 +100,7 @@ Pete Hegseth: I answer for decisions. I don't apologize for defending America. D
 ---
 
 #### CLIP 6: Hallway Fallout / Slammed Door (0:50–1:00)
-* **Google Flow Visual Prompt:** 9:16 vertical frame. Hallway outside Thaddeus’ corner office. Thaddeus storms out, chomping his lit cigar, holding a smoking stack of copier-printed memos. In the background, the artisanal espresso machine explodes in a fountain of milk foam, splattering onto Isaac' vibe-risk charts. Thaddeus slams his office door, rattling the glass panel featuring the text "THADDEUS - EDITOR IN CHIEF". Wide shot.
+* **Google Flow Visual Prompt:** 9:16 vertical frame. Hallway outside Thaddeus’ corner office. Thaddeus storms out, chomping his lit cigar, holding a smoking stack of copier-printed memos. In the background, the artisanal espresso machine explodes in a fountain of milk foam, splattering onto Isaac's vibe-risk charts. Thaddeus slams his office door, rattling the glass panel featuring the text "THADDEUS - EDITOR IN CHIEF". Wide shot.
 * **Character Reference:** Thaddeus (Jonah.jpg), Isaac, Cinnamon (political reporter.jpg)
 * **Camera Directions:** Rapid zoom-out as Thaddeus slams the door, ending on the violently vibrating glass panel.
 * **Dialogue:**

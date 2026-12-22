@@ -36,7 +36,7 @@ No matching BTS draft found in folder. Rely on general newsroom dynamics.
 #### Clip 3: Newsroom Bullpen
 * **Google Flow Prompt**: `2D animated scene, flat cel shading. A hyper-analytical male producer cow frantically waving a printout spreadsheet in front of a sassy red-blazer cow reporter who is trying to light a lavender grief candle next to a polar bear plushie on her desk. Open newsroom environment with desks and monitors in background. 9:16 vertical video.`
 * **Character Tags**: `Isaac (Producer), Cinnamon Champagne (political reporter.jpg)`
-* **Camera Direction**: Handheld whip-pan from Isaac' chaotic spreadsheet to Cinnamon's serene face.
+* **Camera Direction**: Handheld whip-pan from Isaac's chaotic spreadsheet to Cinnamon's serene face.
 * **Dialogue**:
   * **ISAAC**: *(Sweating, hyperventilating)* "Cinnamon! The Vibe-Risk Score for this broadcast just hit ninety-four! We can't cover Iranian oil wealth and Alexander the Great's mosaic in the same block!"
   * **CINNAMON**: *(Sassy, ignoring him)* "Read the room, Isaac. I'm holding space for the Arctic wildlife before I report on geopolitical shadow fleets."
@@ -102,7 +102,7 @@ RE:   SMUGGLING METRICS, FRANKIE VALLI, AND BULLPEN DECORUM
 2. ARCTIC WILDLIFE VIGILS:
    Cinnamon's emergency candlelit vigil for the Icelandic polar 
    bears is a FIRE HAZARD. Extinguish the lavender candles immediately. 
-   Isaac' Vibe-Risk Score is spiking because of smoke alarms, not 
+   Isaac's Vibe-Risk Score is spiking because of smoke alarms, not 
    geopolitics.
 
 3. FRANKIE VALLI TRIBUTES:

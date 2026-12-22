@@ -72,7 +72,7 @@ Here is the complete 3-post publishing package for the **MOO19 News / Cowrent Af
 #### **CLIP 3: Newsroom Bullpen (0:20 - 0:30)**
 * **Google Flow Prompt:** 2D animation, flat cel shading, bold black outlines. 9:16 vertical frame. Open newsroom bullpen floor. Isaac, an anxious hyper-analytical producer holding a glowing digital tablet with charts and spreadsheets, steps between Cinnamon Champagne (political reporter.jpg), a sassy red-blazer cow holding a oversized red "MANDATE" mug, and a desk decorated with partisan confetti. Isaac nervously waves a measuring tape labeled "NEUTRALITY ZONE".
 * **Character Reference Tags:** `Isaac`, `Cinnamon Champagne (political reporter.jpg)`
-* **Camera Directions:** Quick whip-pan from Cinnamon’s mug to Isaac' glowing tablet screen showing a spiking "Vibe-Risk Score" graph.
+* **Camera Directions:** Quick whip-pan from Cinnamon’s mug to Isaac's glowing tablet screen showing a spiking "Vibe-Risk Score" graph.
 * **Dialogue / Audio:**
   * **Cinnamon:** "It’s not a partisan fee, Isaac! It’s an ideological adjustment tax for mandatory morale calibration!"
   * **Isaac:** *(Sweating, hyperventilating)* "Your mug is generating a 94% Vibe-Risk Spike! Thaddeus will have my spreadsheets burned!"

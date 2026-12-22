@@ -69,7 +69,7 @@ Here is the complete 3-post publishing package tailored for the MOO19 News / Cow
 
 #### **CLIP 3: Newsroom Bullpen (0:20 - 0:30)**
 * **Google Flow Prompt:** 2D cartoon animation, 9:16 vertical video. A hyper-analytical male cow producer named Isaac holds a high-tech digital clipboard showing charts labeled 'Vibe-Risk Score'. Sassy red-blazer cow reporter Cinnamon Champagne (political reporter.jpg) steps into frame holding an artisanal oat-milk latte supplied by a sleek copier machine. Flat cel-shaded style, vibrant colors.
-* **Camera Directions:** Medium split-focus shot, camera tilts down from Isaac’ complex chart to Cinnamon sipping her latte nonchalantly.
+* **Camera Directions:** Medium split-focus shot, camera tilts down from Isaac’s complex chart to Cinnamon sipping her latte nonchalantly.
 * **Dialogue:**
   * **Isaac:** "Cinnamon, your unauthorized copier-vendor perks just spiked our brand compliance risk index by 42 percent!"
   * **Cinnamon:** "Isaac, honey, the copier vendor gave us organic bean-to-cup lattes. That’s not a compliance breach, that’s workplace justice."
