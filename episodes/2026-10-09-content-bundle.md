@@ -50,12 +50,12 @@ Here is your complete 3-post publishing package for **MOO19 News / Cowrent Affai
 
 #### **CLIP 3: Newsroom Bullpen (10s)**
 * **Google Flow Prompt:**  
-  `A 9:16 vertical 2D cartoon animation inside a chaotic newsroom bullpen. Miles, a hyper-analytical producer bull in glasses holding a digital tablet with bright red pie charts, argues with Cinnamon Champagne (political reporter.jpg), a sassy cow reporter in a red blazer holding a gratitude journal. Bold outlines, vibrant cel shading.`
-* **Character Tags:** `political reporter.jpg`, `Miles`
-* **Camera Directions:** Over-the-shoulder shot from behind Miles' tablet, whipping fast to face Cinnamon's expressive reaction.
+  `A 9:16 vertical 2D cartoon animation inside a chaotic newsroom bullpen. Isaac, a hyper-analytical producer bull in glasses holding a digital tablet with bright red pie charts, argues with Cinnamon Champagne (political reporter.jpg), a sassy cow reporter in a red blazer holding a gratitude journal. Bold outlines, vibrant cel shading.`
+* **Character Tags:** `political reporter.jpg`, `Isaac`
+* **Camera Directions:** Over-the-shoulder shot from behind Isaac' tablet, whipping fast to face Cinnamon's expressive reaction.
 * **Dialogue:**  
-  **MILES:** "The global market volatility index is up four points because thieves swiped thirty thousand bottles of Italian wine!"  
-  **CINNAMON:** "Miles, sweetie, those wine thieves engaged in hyper-localized wealth redistribution. I'm putting them on our gratitude board!"
+  **ISAAC:** "The global market volatility index is up four points because thieves swiped thirty thousand bottles of Italian wine!"  
+  **CINNAMON:** "Isaac, sweetie, those wine thieves engaged in hyper-localized wealth redistribution. I'm putting them on our gratitude board!"
 
 ---
 
@@ -124,7 +124,7 @@ Effective immediately, the following station rules are enforced:
    - Tiffany is banned from using the phrase "Rogue Globalist Kangaroo Court" more than 3 times per segment.
    - Valhalla is banned from playing tiny violin sound effects whenever the State Department releases a statement.
 
-3. WORKFLOW & VIBE RISKS: Miles, stop circulating spreadsheets calculating the financial depreciation of our green room snacks. 
+3. WORKFLOW & VIBE RISKS: Isaac, stop circulating spreadsheets calculating the financial depreciation of our green room snacks. 
 
 4. CYBERSECURITY: "Yandex" is a tech firm, NOT yoga pants. Noelle, stop asking IT for discount codes.
 

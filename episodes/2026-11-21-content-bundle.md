@@ -15,7 +15,7 @@
 ﻿COWRENT AFFAIRS | NOVEMBER 17–20, 2026
 Cowrent Affairs — The Hot Seat & the Cold Open
 November 17–20, 2026
-Episode context: Pete Hegseth is Cowrent Affairs’ featured interview guest for the week. Tiffany is delighted: her welcome is warm, her patriotic enthusiasm unmistakable, and her questions invite the confident, plainspoken exchange she came for. Valhalla sees an opportunity to test the secretary’s arguments rather than admire their delivery. Eight self-contained featured clips present selected exchanges through host setups, punchy guest responses and character-driven closing lines. The posts introduce each released clip and the guest’s visit to Cowrent Affairs. Hegseth speaks as an unapologetically proud veteran, not a cautious panelist. The hosts do not address each other in their promos or introductory posts; their ideological collision explodes in the accompanying bickering. Behind the scenes, Cinnamon’s unauthorized copier-vendor perks become a battle over guest access while Miles tries to keep the interview edit out of the hosts’ continuing contest to own the last word.
+Episode context: Pete Hegseth is Cowrent Affairs’ featured interview guest for the week. Tiffany is delighted: her welcome is warm, her patriotic enthusiasm unmistakable, and her questions invite the confident, plainspoken exchange she came for. Valhalla sees an opportunity to test the secretary’s arguments rather than admire their delivery. Eight self-contained featured clips present selected exchanges through host setups, punchy guest responses and character-driven closing lines. The posts introduce each released clip and the guest’s visit to Cowrent Affairs. Hegseth speaks as an unapologetically proud veteran, not a cautious panelist. The hosts do not address each other in their promos or introductory posts; their ideological collision explodes in the accompanying bickering. Behind the scenes, Cinnamon’s unauthorized copier-vendor perks become a battle over guest access while Isaac tries to keep the interview edit out of the hosts’ continuing contest to own the last word.
 Interview format: Each featured clip totals 120–130 spoken words across a host setup, a Hegseth response and a closing point. The intro post supplies a separate comic premise and context—not the video repeated in writing. Bickering follows the specific guest response and escalates the hosts’ opposing interpretations.
 Tuesday, November 17, 2026 — The Flag and the Orders
 Tiffany — Introductory X post
@@ -67,11 +67,11 @@ Pete Hegseth: I answer for decisions. I don't apologize for defending America. D
 ---
 
 #### CLIP 3: Newsroom Bullpen — The Metrics vs. Mood War (0:20–0:30)
-* **Google Flow Visual Prompt:** 9:16 vertical frame. Busy 2D animated newsroom bullpen. In foreground, Miles—a twitchy, hyper-analytical producer bull in round glasses—frantically waves a 41-page paper matrix covered in red bar charts. In background, Cinnamon Champagne, a sassy red-blazer cow reporter (political reporter.jpg), stands beside a gleaming, over-the-top luxury espresso machine labeled "XEROX COPIER PERK VENDOR" while handing out artisanal donuts to production assistants. Mid-shot.
-* **Character Reference:** Cinnamon Champagne (political reporter.jpg), Miles
-* **Camera Directions:** Whip-pan right from Miles’ trembling spreadsheet to Cinnamon dramatically pouring milk foam into a gilded cup.
+* **Google Flow Visual Prompt:** 9:16 vertical frame. Busy 2D animated newsroom bullpen. In foreground, Isaac—a twitchy, hyper-analytical producer bull in round glasses—frantically waves a 41-page paper matrix covered in red bar charts. In background, Cinnamon Champagne, a sassy red-blazer cow reporter (political reporter.jpg), stands beside a gleaming, over-the-top luxury espresso machine labeled "XEROX COPIER PERK VENDOR" while handing out artisanal donuts to production assistants. Mid-shot.
+* **Character Reference:** Cinnamon Champagne (political reporter.jpg), Isaac
+* **Camera Directions:** Whip-pan right from Isaac’ trembling spreadsheet to Cinnamon dramatically pouring milk foam into a gilded cup.
 * **Dialogue:**
-  > **MILES:** "Cinnamon! The copier vendor’s high-altitude roast is driving our studio anxiety metrics into the red zone!"
+  > **ISAAC:** "Cinnamon! The copier vendor’s high-altitude roast is driving our studio anxiety metrics into the red zone!"
   > 
   > **CINNAMON:** *(Sassy)* "Darling, high anxiety requires high-elevation caffeine. Keep your spreadsheet away from my morale ritual."
 
@@ -100,8 +100,8 @@ Pete Hegseth: I answer for decisions. I don't apologize for defending America. D
 ---
 
 #### CLIP 6: Hallway Fallout / Slammed Door (0:50–1:00)
-* **Google Flow Visual Prompt:** 9:16 vertical frame. Hallway outside Thaddeus’ corner office. Thaddeus storms out, chomping his lit cigar, holding a smoking stack of copier-printed memos. In the background, the artisanal espresso machine explodes in a fountain of milk foam, splattering onto Miles' vibe-risk charts. Thaddeus slams his office door, rattling the glass panel featuring the text "THADDEUS - EDITOR IN CHIEF". Wide shot.
-* **Character Reference:** Thaddeus (Jonah.jpg), Miles, Cinnamon (political reporter.jpg)
+* **Google Flow Visual Prompt:** 9:16 vertical frame. Hallway outside Thaddeus’ corner office. Thaddeus storms out, chomping his lit cigar, holding a smoking stack of copier-printed memos. In the background, the artisanal espresso machine explodes in a fountain of milk foam, splattering onto Isaac' vibe-risk charts. Thaddeus slams his office door, rattling the glass panel featuring the text "THADDEUS - EDITOR IN CHIEF". Wide shot.
+* **Character Reference:** Thaddeus (Jonah.jpg), Isaac, Cinnamon (political reporter.jpg)
 * **Camera Directions:** Rapid zoom-out as Thaddeus slams the door, ending on the violently vibrating glass panel.
 * **Dialogue:**
   > **THADDEUS:** *(Yelling)* "Cut the edit! Get Hegseth on set, get the copier guy off the floor, and somebody explain to me why we’re enforcing a border wall with Ottawa!"
@@ -112,7 +112,7 @@ Pete Hegseth: I answer for decisions. I don't apologize for defending America. D
 #### EPISODE REEL CAPTION & HASHTAGS
 
 **Caption:**
-> The Hegseth interview hasn’t even aired yet and the newsroom is already divided into two armed camps: those who think gratitude needs a parade, and those who think every parade needs a congressional subpoena. Meanwhile, Miles discovered Cinnamon’s unauthorized copier-vendor perks, and Thaddeus just caught Skip trying to calculate the geopolitical impact of Canada’s social outing ban on his country club membership. 
+> The Hegseth interview hasn’t even aired yet and the newsroom is already divided into two armed camps: those who think gratitude needs a parade, and those who think every parade needs a congressional subpoena. Meanwhile, Isaac discovered Cinnamon’s unauthorized copier-vendor perks, and Thaddeus just caught Skip trying to calculate the geopolitical impact of Canada’s social outing ban on his country club membership. 
 > 
 > Catch the full *Cowrent Affairs* firestorm tonight at 11/10c on MOO19 News! 🐮📺🇺🇸
 > 
@@ -140,7 +140,7 @@ SUBJECT:   HEGSETH VISIT, VENDOR ESPRESSO PERKS, AND CANADIAN PROTOCOLS
 ===================================================================
 
 1. HEGSETH INTERVIEW EDITING:
-   I am watching Miles and Cinnamon turn this week's Pete Hegseth 
+   I am watching Isaac and Cinnamon turn this week's Pete Hegseth 
    interview into a personal turf war. Tiffany wants the intro scored 
    with brass cannons; Valhalla wants a 12-minute cross-examination 
    on grand strategy. We are airing eight clean clips. No host gets 
@@ -153,7 +153,7 @@ SUBJECT:   HEGSETH VISIT, VENDOR ESPRESSO PERKS, AND CANADIAN PROTOCOLS
    Artisanal Espresso & Pastry Package" directly with our Xerox 
    technician in exchange for prime guest-lounge access. Effective 
    immediately, the multi-tiered donut tower in the hallway is 
-   CONFISCATED. Miles, stop calculating the "vibe-risk score" of dark 
+   CONFISCATED. Isaac, stop calculating the "vibe-risk score" of dark 
    roast coffee and get back to tracking the Anthropic market sell-off.
 
 3. PENTAGON MEMO ON CANADIAN MILITARY SOCIAL ACTIVITIES:

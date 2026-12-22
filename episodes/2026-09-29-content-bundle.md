@@ -17,7 +17,7 @@ Cowrent Affairs — “No Reply Thread Required”
 Episode dates: September 29–October 1, 2026
 Episode context: The reply threads are dark, so Tiffany and Valhalla have to land the hit on the first swing. This is a week of ambitious machines, private power, public infrastructure, border politics, and a capital city trying to turn one unconfirmed naming report into a national blood sport. Tiffany makes the case for competence, sovereignty, work, and American nerve. Valhalla asks who pays, who gets heard, and why every institution now thinks a press release counts as a conscience.
 Format for this episode: Six standalone packages only—one decisive introductory X post and one naturally speakable 30-second video each for Tiffany and Valhalla every day. No bicker threads. The posts carry a complete, provocative point of view on their own rather than serving as a setup for a reply chain.
-Continuing secondary storyline: The Seating Chart Cold War becomes the Hotline War. With the newsroom’s usual argument loop gone quiet, Cinnamon starts a listener voicemail line called THE PEOPLE’S COMPLAINT DEPARTMENT. Miles creates an approval grid for every message. Thaddeus disconnects the phone, then discovers the office landline is forwarding every complaint to his desk. The accidental hotline becomes the only thing anyone in the building agrees is working.
+Continuing secondary storyline: The Seating Chart Cold War becomes the Hotline War. With the newsroom’s usual argument loop gone quiet, Cinnamon starts a listener voicemail line called THE PEOPLE’S COMPLAINT DEPARTMENT. Isaac creates an approval grid for every message. Thaddeus disconnects the phone, then discovers the office landline is forwarding every complaint to his desk. The accidental hotline becomes the only thing anyone in the building agrees is working.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Tuesday, September 29, 2026 — Chapter One: The Future Needs a Flight Plan
 Tiffany — Introductory X post
@@ -33,7 +33,7 @@ Valhalla — 30-second video script
 Nvidia says it has built an open platform to put boundaries around AI agents—software that can make decisions, use tools, and occasionally give everyone the warm feeling of a Roomba applying for a management job. Fine. Guardrails are better than vibes.
 But this is still a company product, not a public law, a government rule, or proof that AI risk has been solved. On the same day, Nvidia’s board expanded its share-repurchase authorization by $150 billion. That is corporate power in one neat package: safety architecture for the machines, financial architecture for the shareholders, and the public told to admire the innovation from behind the glass. The question is not whether we build AI. The question is whether democracy gets an admin password.
 Possible highlight for behind the scenes
-Cinnamon opens THE PEOPLE’S COMPLAINT DEPARTMENT with a toy space helmet and a red hotline phone. Miles refuses to approve the greeting until every caller selects a jurisdiction. Thaddeus picks up the handset, hears three simultaneous complaints about printer toner, and says, “Congratulations. You invented Congress with worse hold music.”
+Cinnamon opens THE PEOPLE’S COMPLAINT DEPARTMENT with a toy space helmet and a red hotline phone. Isaac refuses to approve the greeting until every caller selects a jurisdiction. Thaddeus picks up the handset, hears three simultaneous complaints about printer toner, and says, “Congratulations. You invented Congress with worse hold music.”
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Wednesday, September 30, 2026 — Chapter Two: Ore, Air, and the Fine Print
 Tiffany — Introductory X post
@@ -59,7 +59,7 @@ The reply threads are dark, which means the hot takes have to hit on the first s
 * **Character Reference:** Thaddeus (Jonah.jpg)
 * **Camera Directions:** Static medium shot, quick snap-zoom onto Thaddeus’ twitching eye as the phone rings with a loud retro chime.
 * **Dialogue:**
-  * **THADDEUS:** *(Growling into cigar)* "Miles! Why is a viewer from Toledo screaming in my ear that Starship’s engine shut down because of 'bad feng shui'? Cut this phone cord!"
+  * **THADDEUS:** *(Growling into cigar)* "Isaac! Why is a viewer from Toledo screaming in my ear that Starship’s engine shut down because of 'bad feng shui'? Cut this phone cord!"
 
 ---
 
@@ -74,12 +74,12 @@ The reply threads are dark, which means the hot takes have to hit on the first s
 ---
 
 #### CLIP 3 (0:20–0:30) — Newsroom Bullpen
-* **Visual Prompt (Google Flow):** Clean 2D cartoon newsroom bullpen. Cinnamon Champagne (a sassy red-blazer cow reporter) wears a plastic yellow toy space helmet while talking animatedly into a red hotline landline receiver. Miles (a hyper-analytical producer in glasses holding a digital tablet and a massive flow-chart clipboard) stands over her desk holding up a sign that reads "JURISDICTION UNAPPROVED."
-* **Character Reference:** Cinnamon Champagne (political reporter.jpg), Miles
-* **Camera Directions:** Medium-wide shot, panning slightly as Miles shoves a spreadsheet in front of Cinnamon's face.
+* **Visual Prompt (Google Flow):** Clean 2D cartoon newsroom bullpen. Cinnamon Champagne (a sassy red-blazer cow reporter) wears a plastic yellow toy space helmet while talking animatedly into a red hotline landline receiver. Isaac (a hyper-analytical producer in glasses holding a digital tablet and a massive flow-chart clipboard) stands over her desk holding up a sign that reads "JURISDICTION UNAPPROVED."
+* **Character Reference:** Cinnamon Champagne (political reporter.jpg), Isaac
+* **Camera Directions:** Medium-wide shot, panning slightly as Isaac shoves a spreadsheet in front of Cinnamon's face.
 * **Dialogue:**
   * **CINNAMON:** *(Into phone, wearing space helmet)* "Welcome to The People's Complaint Department! Tell me about your feelings regarding AI guardrails!"
-  * **MILES:** "Stop! Caller 44 did not log their tax zip code! Their vibe-risk score is uncalibrated!"
+  * **ISAAC:** "Stop! Caller 44 did not log their tax zip code! Their vibe-risk score is uncalibrated!"
 
 ---
 
@@ -140,7 +140,7 @@ To clarify several issues raised by the public today:
    test flight. Stop calling me to blame "cosmic alignment."
 2. Nvidia’s $150 Billion share buyback program is not something I 
    can reverse from my office.
-3. Miles' 41-page "Jurisdiction & Vibe-Risk Approval Matrix" has 
+3. Isaac' 41-page "Jurisdiction & Vibe-Risk Approval Matrix" has 
    been recycled.
 
 We have news to report. Put down the toy space helmets, unplug the 

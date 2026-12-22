@@ -15,7 +15,7 @@
 ﻿COWRENT AFFAIRS | NOVEMBER 17–20, 2026
 Cowrent Affairs — The Hot Seat & the Cold Open
 November 17–20, 2026
-Episode context: Pete Hegseth is Cowrent Affairs’ featured interview guest for the week. Tiffany is delighted: her welcome is warm, her patriotic enthusiasm unmistakable, and her questions invite the confident, plainspoken exchange she came for. Valhalla sees an opportunity to test the secretary’s arguments rather than admire their delivery. Eight self-contained featured clips present selected exchanges through host setups, punchy guest responses and character-driven closing lines. The posts introduce each released clip and the guest’s visit to Cowrent Affairs. Hegseth speaks as an unapologetically proud veteran, not a cautious panelist. The hosts do not address each other in their promos or introductory posts; their ideological collision explodes in the accompanying bickering. Behind the scenes, Cinnamon’s unauthorized copier-vendor perks become a battle over guest access while Miles tries to keep the interview edit out of the hosts’ continuing contest to own the last word.
+Episode context: Pete Hegseth is Cowrent Affairs’ featured interview guest for the week. Tiffany is delighted: her welcome is warm, her patriotic enthusiasm unmistakable, and her questions invite the confident, plainspoken exchange she came for. Valhalla sees an opportunity to test the secretary’s arguments rather than admire their delivery. Eight self-contained featured clips present selected exchanges through host setups, punchy guest responses and character-driven closing lines. The posts introduce each released clip and the guest’s visit to Cowrent Affairs. Hegseth speaks as an unapologetically proud veteran, not a cautious panelist. The hosts do not address each other in their promos or introductory posts; their ideological collision explodes in the accompanying bickering. Behind the scenes, Cinnamon’s unauthorized copier-vendor perks become a battle over guest access while Isaac tries to keep the interview edit out of the hosts’ continuing contest to own the last word.
 Interview format: Each featured clip totals 120–130 spoken words across a host setup, a Hegseth response and a closing point. The intro post supplies a separate comic premise and context—not the video repeated in writing. Bickering follows the specific guest response and escalates the hosts’ opposing interpretations.
 Tuesday, November 17, 2026 — The Flag and the Orders
 Tiffany — Introductory X post
@@ -69,12 +69,12 @@ Here is the complete 3-post publishing package for the **MOO19 News / Cowrent Af
 ---
 
 #### Clip 3: Newsroom Bullpen (0:20 – 0:30)
-* **Google Flow Prompt:** `2D cartoon animation, 9:16 vertical video. Newsroom bullpen setting. Hyper-analytical human producer Miles hyperventilating over a glowing tablet showing spreadsheets, while sassy red-blazer cow Cinnamon Champagne (political reporter.jpg) nonchalantly eats an oversized glazed croissant off a press badge lanyard.`
-* **Character Reference Tag:** `@Miles_Producer` & `@Cinnamon_Champagne`
-* **Camera Directions:** Pan right from Miles’ twitching eye to Cinnamon holding up a bakery box.
+* **Google Flow Prompt:** `2D cartoon animation, 9:16 vertical video. Newsroom bullpen setting. Hyper-analytical human producer Isaac hyperventilating over a glowing tablet showing spreadsheets, while sassy red-blazer cow Cinnamon Champagne (political reporter.jpg) nonchalantly eats an oversized glazed croissant off a press badge lanyard.`
+* **Character Reference Tag:** `@Isaac_Producer` & `@Cinnamon_Champagne`
+* **Camera Directions:** Pan right from Isaac’ twitching eye to Cinnamon holding up a bakery box.
 * **Dialogue:**
-  **MILES:** "The copier vendor’s pastry bribe boosted our department vibe-risk score by 42%! It's an illegal workflow perk!"
-  **CINNAMON:** "It’s called a morale ritual, Miles. If Xerox wants exclusive interview access, they pay in almond croissants."
+  **ISAAC:** "The copier vendor’s pastry bribe boosted our department vibe-risk score by 42%! It's an illegal workflow perk!"
+  **CINNAMON:** "It’s called a morale ritual, Isaac. If Xerox wants exclusive interview access, they pay in almond croissants."
 
 ---
 
@@ -138,7 +138,7 @@ SUBJECT:   UNAUTHORIZED VENDOR PERKS & HOST DECORUM IN FRONT OF GUESTS
    boxes of French butter croissants from our copier service vendor 
    in exchange for 'preferred green room access' during the Hegseth 
    interview. Effective immediately, vendor pastries are SEIZED. 
-   If I catch Miles calculating the 'vibe-risk score' of a cheese 
+   If I catch Isaac calculating the 'vibe-risk score' of a cheese 
    danish again, his spreadsheet privileges will be revoked.
 
 2. GUEST INTERVIEW DECORUM:

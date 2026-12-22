@@ -46,11 +46,11 @@ Here is the complete 3-post publishing package for **MOO19 News / Cowrent Affair
 ---
 
 #### **Clip 3: Newsroom Bullpen**
-* **Google Flow Prompt:** 2D animated cartoon newsroom. Hyper-analytical producer Miles holding a glowing tablet next to a whiteboard full of absurd flowcharts labeled 'Vibe-Risk' and 'Gratitude ROI'. Sassy red-blazer cow reporter Cinnamon Champagne stands holding a plush 'gratitude pillow'.
-* **Character Reference:** Miles, Cinnamon Champagne (political reporter.jpg)
-* **Camera Directions:** Quick whip-pan from Miles' whiteboard to Cinnamon holding up the pillow.
+* **Google Flow Prompt:** 2D animated cartoon newsroom. Hyper-analytical producer Isaac holding a glowing tablet next to a whiteboard full of absurd flowcharts labeled 'Vibe-Risk' and 'Gratitude ROI'. Sassy red-blazer cow reporter Cinnamon Champagne stands holding a plush 'gratitude pillow'.
+* **Character Reference:** Isaac, Cinnamon Champagne (political reporter.jpg)
+* **Camera Directions:** Quick whip-pan from Isaac' whiteboard to Cinnamon holding up the pillow.
 * **Dialogue:**
-  **MILES:** "Our workflow algorithm indicates calling foreign leaders 'ungrateful' drops our demographic vibe-score by 14%!"
+  **ISAAC:** "Our workflow algorithm indicates calling foreign leaders 'ungrateful' drops our demographic vibe-score by 14%!"
   **CINNAMON:** "Which is why I’ve initiated a team Gratitude Circle! Everyone hug the pillow and apologize to the Federal Reserve!"
 
 ---
@@ -113,7 +113,7 @@ SUBJECT: DIPLOMATIC PROTOCOLS & AUCTION EXPENSE REJECTION
 Effective immediately, the following operational adjustments are MANDATORY:
 
 1. DIPLOMATIC COVERAGE:
-   - The word "Ungrateful" may NOT be used to describe foreign heads of state unless accompanied by a certified 3-page Thank-You Note template drafted by Miles.
+   - The word "Ungrateful" may NOT be used to describe foreign heads of state unless accompanied by a certified 3-page Thank-You Note template drafted by Isaac.
    - We are NOT covering Putin's "Peace Offer" as a "Generous Early Holiday Gift." Valhalla, stop laughing on mic.
 
 2. STATION EXPENSES:
@@ -122,7 +122,7 @@ Effective immediately, the following operational adjustments are MANDATORY:
 
 3. ECONOMIC & METRIC REPORTING:
    - Federal Reserve interest rate hikes planned through 2027 will NOT be blamed on Cinnamon’s "Negative Financial Karma Circles."
-   - If anyone mentions gas infrastructure while Miles is calculating vibe-risk metrics, you are on weekend graveyard weather duty with Sunshine.
+   - If anyone mentions gas infrastructure while Isaac is calculating vibe-risk metrics, you are on weekend graveyard weather duty with Sunshine.
 
 GET BACK TO WORK OR I'M CUTTING CABLE IN THE BREAKROOM.
 

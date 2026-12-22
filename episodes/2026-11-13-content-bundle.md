@@ -15,7 +15,7 @@
 ﻿COWRENT AFFAIRS | NOVEMBER 12–14, 2026
 Cowrent Affairs — Minority Reports, Majority Problems & the Breakfast Coup
 November 12–14, 2026
-Episode context: Washington is arguing about who gets to investigate, who gets to negotiate, and whose victory comes with actual authority. Tiffany backs Hegseth, welcomes Jim Jordan’s incoming opposition role, and defends President Trump’s ability to negotiate immigration without letting Democrats rewrite the Republican platform. Valhalla wants the next Democratic majority to turn its numbers into protection for ordinary people—not a longer acceptance speech. The pianist rescue supplies a rare break from manufactured heroics: two fishermen did the useful thing. Back at Cowrent Affairs, Thaddeus abolishes self-appointed management titles. Cinnamon responds by pursuing something much more dangerous: private access to the boss. Miles receives a breakfast invitation and immediately wishes he hadn’t. Tiffany suspects favoritism. Valhalla suspects he is losing his assistant to the superior coffee.
+Episode context: Washington is arguing about who gets to investigate, who gets to negotiate, and whose victory comes with actual authority. Tiffany backs Hegseth, welcomes Jim Jordan’s incoming opposition role, and defends President Trump’s ability to negotiate immigration without letting Democrats rewrite the Republican platform. Valhalla wants the next Democratic majority to turn its numbers into protection for ordinary people—not a longer acceptance speech. The pianist rescue supplies a rare break from manufactured heroics: two fishermen did the useful thing. Back at Cowrent Affairs, Thaddeus abolishes self-appointed management titles. Cinnamon responds by pursuing something much more dangerous: private access to the boss. Isaac receives a breakfast invitation and immediately wishes he hadn’t. Tiffany suspects favoritism. Valhalla suspects he is losing his assistant to the superior coffee.
 Thursday, November 12, 2026 — The Referral and the Rescue
 Tiffany — Introductory X post
 Post time: Thursday, November 12, 2026, 3:00 PM local time
@@ -55,12 +55,12 @@ My favorite hobby is winning arguments. This rescue has left me dangerously agre
   * **VALHALLA:** "Tiffany, the resolution was sent to committee! That’s not an acquittal, that’s taking the smoke alarm into the closet because you hate the ringing!"
 
 #### CLIP 3: Newsroom Bullpen — Metrics vs. The Boss’s Breakfast
-* **Google Flow Prompt:** `2D animated scene, 9:16 vertical. Open newsroom office bullpen filled with glowing server racks. Miles (hyper-analytical producer bull, thick glasses, blue dress shirt) sweating over a tablet showing a zeroed-out Microsoft Outlook uptime graph, while Cinnamon Champagne (sassy red-blazer cow, political reporter.jpg) leans over his desk with a smug mug of espresso. Flat cel shading.`
-* **Character Reference Tags:** `@Miles, @Cinnamon (political reporter.jpg)`
-* **Camera Directions:** Low-angle push-in on Miles' twitching eye, panning across to Cinnamon holding a sleek, silver-engraved invitation card.
+* **Google Flow Prompt:** `2D animated scene, 9:16 vertical. Open newsroom office bullpen filled with glowing server racks. Isaac (hyper-analytical producer bull, thick glasses, blue dress shirt) sweating over a tablet showing a zeroed-out Microsoft Outlook uptime graph, while Cinnamon Champagne (sassy red-blazer cow, political reporter.jpg) leans over his desk with a smug mug of espresso. Flat cel shading.`
+* **Character Reference Tags:** `@Isaac, @Cinnamon (political reporter.jpg)`
+* **Camera Directions:** Low-angle push-in on Isaac' twitching eye, panning across to Cinnamon holding a sleek, silver-engraved invitation card.
 * **Dialogue:**
-  * **MILES:** "Outlook is down globally, chip export controls are unraveling in Cabinet feuds, and my Vibe-Risk Score is in the toilet!"
-  * **CINNAMON:** *(Sipping espresso)* "Sucks for your spreadsheet, Miles. Thaddeus just invited me to private executive breakfast. Enjoy your instant coffee, Valhalla’s losing his assistant to my barista by noon."
+  * **ISAAC:** "Outlook is down globally, chip export controls are unraveling in Cabinet feuds, and my Vibe-Risk Score is in the toilet!"
+  * **CINNAMON:** *(Sipping espresso)* "Sucks for your spreadsheet, Isaac. Thaddeus just invited me to private executive breakfast. Enjoy your instant coffee, Valhalla’s losing his assistant to my barista by noon."
 
 #### CLIP 4: MOO19 News Anchor Desk — Pre-Show Outage Panic
 * **Google Flow Prompt:** `2D animated scene, 9:16 vertical. Glamorous news desk studio setup with blue background screen. Skip Zinfandel (smug bull anchor, pompadour hair, purple tie, NEWSCASTER_v2.jpg) adjusting his hair with a pocket mirror while Noelle Piper Grace (blonde cow co-anchor, green dress, pearls, CO ANCHOR.jpg) panics while tapping a completely frozen teleprompter screen. Crisp animation, bold lines.`
@@ -92,7 +92,7 @@ My favorite hobby is winning arguments. This rescue has left me dangerously agre
 
 > **IT is down, titles are canceled, and the Pentagon defense is heating up the studio.** 🐮📺
 > 
-> Microsoft crashed, Outlook died, but the arguments at MOO19 News never sleep. While Thaddeus shreds every fake executive title in the building, Tiffany and Valhalla throw down over Massie's impeachment referral and Hegseth's Pentagon battle. Meanwhile, Cinnamon sneaks into executive breakfast territory while Miles calculates total operational doom. 
+> Microsoft crashed, Outlook died, but the arguments at MOO19 News never sleep. While Thaddeus shreds every fake executive title in the building, Tiffany and Valhalla throw down over Massie's impeachment referral and Hegseth's Pentagon battle. Meanwhile, Cinnamon sneaks into executive breakfast territory while Isaac calculates total operational doom. 
 > 
 > Drop your hot take below: Was referring Massie's resolution to committee a defense of power or sweeping smoke into the closet? ✍️👇
 > 
@@ -129,7 +129,7 @@ Certain staff members (looking directly at Cinnamon Champagne) have been spreadi
 Keep the commentary focused on authority and procedure. Tiffany, tone down the contempt for congressional colleagues. Valhalla, stop using magical metaphors about rabbits in unlocked car trunks. Report the 211–204 referral vote and let the audience figure out who is avoiding the smoke alarm.
 
 5. CATALINA RESCUE STORY:
-Run the Catalina cruise pianist story. Two fishermen did a useful thing. It is the only redeeming piece of news on the wire today. Do not over-analyze it, Miles.
+Run the Catalina cruise pianist story. Two fishermen did a useful thing. It is the only redeeming piece of news on the wire today. Do not over-analyze it, Isaac.
 
 GET BACK TO WORK.
 

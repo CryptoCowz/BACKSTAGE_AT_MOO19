@@ -16,7 +16,7 @@
 “Five Days, Forty-Seven Grievances & a Ballot Box”
 Episode dates: October 17–19, 2026
 Episode context: The country is running two opposite errands at once: trying to grieve and make sense of a devastating school shooting in Bend, Oregon, while Washington runs another personality-speed trial for the cameras. A five-day press-secretary tenure has already become a political unit of measurement. Rumors about who controls the White House have turned into a loyalty recital. Protest organizers are repackaging outrage as voter logistics, ICE is chasing a numbers target it insists is not a quota, and the refugee program is being asked to explain why its narrow front door is marked for one preferred group. Tiffany wants a country that can protect people, enforce laws, and still tell the truth about its machinery. Valhalla wants every glossy official story held up to the light until the seams start arguing back.
-Continuing secondary storyline: The Five-Day Review Board. After watching a White House spokesperson last five days, Thaddeus announces that every newsroom role will now be “acting” until it survives one workweek. Cinnamon promptly prints herself a badge reading Acting Senior Acting Assistant. Miles builds a stability matrix with 47 tabs, one for each unsigned grievance found in the Spokesbox. The Spokesbox itself has now served longer than several political careers, which makes it insufferably smug despite being made of cereal packaging.
+Continuing secondary storyline: The Five-Day Review Board. After watching a White House spokesperson last five days, Thaddeus announces that every newsroom role will now be “acting” until it survives one workweek. Cinnamon promptly prints herself a badge reading Acting Senior Acting Assistant. Isaac builds a stability matrix with 47 tabs, one for each unsigned grievance found in the Spokesbox. The Spokesbox itself has now served longer than several political careers, which makes it insufferably smug despite being made of cereal packaging.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Saturday, October 17, 2026 — Chapter One: The Locked Door and the Revolving Podium
 Tiffany — Introductory X post
@@ -69,11 +69,11 @@ Here is the complete 3-post publishing package for the **MOO19 News / Cowrent Af
 ---
 
 #### Clip 3: Newsroom Bullpen (0:20–0:30)
-* **Google Flow Visual Prompt:** 9:16 vertical 2D cartoon animation. Busy newsroom bullpen. Miles, a hyper-analytical producer, waves a massive 47-tab printout chart in front of Cinnamon Champagne (political reporter.jpg), a sassy red-blazer cow reporter. Cinnamon is wearing three stacked ID badges reading "Acting Senior Acting Assistant."
-* **Character Tags:** Miles, Cinnamon Champagne (political reporter.jpg)
-* **Camera Directions:** Whip pan from Miles’ twitching eye to Cinnamon adjusting her stack of badges.
+* **Google Flow Visual Prompt:** 9:16 vertical 2D cartoon animation. Busy newsroom bullpen. Isaac, a hyper-analytical producer, waves a massive 47-tab printout chart in front of Cinnamon Champagne (political reporter.jpg), a sassy red-blazer cow reporter. Cinnamon is wearing three stacked ID badges reading "Acting Senior Acting Assistant."
+* **Character Tags:** Isaac, Cinnamon Champagne (political reporter.jpg)
+* **Camera Directions:** Whip pan from Isaac’ twitching eye to Cinnamon adjusting her stack of badges.
 * **Dialogue:**  
-  **MILES:** "My stability matrix has 47 tabs! Tab 12 measures the vibe-risk score of this cereal box taking Skip’s job!"  
+  **ISAAC:** "My stability matrix has 47 tabs! Tab 12 measures the vibe-risk score of this cereal box taking Skip’s job!"  
   **CINNAMON:** *(Snapping fingers)* "Honey, my badge says Acting Senior Acting Assistant. If I survive until Thursday, I get a parking spot!"
 
 ---
@@ -99,12 +99,12 @@ Here is the complete 3-post publishing package for the **MOO19 News / Cowrent Af
 ---
 
 #### Clip 6: Hallway Fallout / Slammed Door (0:50–1:00)
-* **Google Flow Visual Prompt:** 9:16 vertical 2D cartoon animation. Outside Thaddeus' office door. Thaddeus opens his door, hurls the clip-on-tie-wearing cereal Spokesbox straight into Miles' face, smashing a stack of spreadsheets, and slams the heavy oak door shut. Smoke trails from his cigar.
-* **Character Tags:** Thaddeus (Jonah.jpg), Miles
+* **Google Flow Visual Prompt:** 9:16 vertical 2D cartoon animation. Outside Thaddeus' office door. Thaddeus opens his door, hurls the clip-on-tie-wearing cereal Spokesbox straight into Isaac' face, smashing a stack of spreadsheets, and slams the heavy oak door shut. Smoke trails from his cigar.
+* **Character Tags:** Thaddeus (Jonah.jpg), Isaac
 * **Camera Directions:** Wide shot down the corridor, static camera, ending on the violently shaking office door with a loud *SLAM* graphic overlay.
 * **Dialogue:**  
   **THADDEUS:** *(Shouting behind door)* "That box just outlasted the press secretary! Clear the bullpen and get me a script!"  
-  **MILES:** *(On the floor, groaning)* "The Spokesbox... just ruined my tab on grievance retention..."
+  **ISAAC:** *(On the floor, groaning)* "The Spokesbox... just ruined my tab on grievance retention..."
 
 ---
 
@@ -140,7 +140,7 @@ MOO19 News is instituting the "Five-Day Review Policy."
 
 1. ALL ROLES ARE NOW "ACTING":
    No title is permanent. Skip is Acting Anchor. Valhalla is Acting 
-   Realist. Miles is Acting Metric-hoarder. Cinnamon is Acting Senior 
+   Realist. Isaac is Acting Metric-hoarder. Cinnamon is Acting Senior 
    Acting Assistant. If you survive 120 continuous work hours without 
    a PR collapse, you may apply for a temporary nametag.
 
@@ -165,7 +165,7 @@ Get back to work.
 **Caption:**  
 INTERNAL LEAK: Thaddeus has officially placed the entire MOO19 Newsroom on 5-day probationary status. If the White House Press Podium can turn into a revolving door, nobody at Cowrent Affairs gets job security without earning it 120 hours at a time. 
 
-Swipe up to view Miles’ 47-tab Grievance Matrix (if you dare). 📄📦
+Swipe up to view Isaac’ 47-tab Grievance Matrix (if you dare). 📄📦
 
 #MOO19News #CowrentAffairs #BehindTheScenes #WorkplaceSatire #Memo #ActingStatus #MediaSatire #CartoonArt
 

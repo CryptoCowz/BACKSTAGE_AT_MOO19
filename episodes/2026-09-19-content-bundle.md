@@ -15,7 +15,7 @@
 ﻿Cowrent Affairs: The Fine-Print Republic Video Scripts
 
 
-Each video has its own separate four-comment bicker thread, with exactly two responses from Tiffany and two from Valhalla. The back-to-school staff drive runs through the introductory posts, with Cinnamon, Miles, and Thaddeus competing to turn useful school supplies into a wildly overproduced civic emergency.
+Each video has its own separate four-comment bicker thread, with exactly two responses from Tiffany and two from Valhalla. The back-to-school staff drive runs through the introductory posts, with Cinnamon, Isaac, and Thaddeus competing to turn useful school supplies into a wildly overproduced civic emergency.
 
 
 ________________
@@ -57,7 +57,7 @@ Here is the complete 3-post publishing package for today's **MOO19 News / Cowren
 * **Character Tag:** `@Thaddeus_EIC` (Jonah.jpg style)
 * **Camera Direction:** Medium close-up, fast zoom into Thaddeus slammed hands on his desk, smoke curling from cigar.
 * **Dialogue:**
-  > **THADDEUS:** *"Miles! Why is my coffee mug currently serving as a tactical supply bunker for forty-two safety scissors? We cover global annexations, not grade-school prepper hoards!"*
+  > **THADDEUS:** *"Isaac! Why is my coffee mug currently serving as a tactical supply bunker for forty-two safety scissors? We cover global annexations, not grade-school prepper hoards!"*
 
 ---
 
@@ -73,11 +73,11 @@ Here is the complete 3-post publishing package for today's **MOO19 News / Cowren
 ---
 
 #### **CLIP 3: Newsroom Bullpen (0:20 - 0:30)**
-* **Google Flow Visual Prompt:** 2D animated bullpen shot. Miles (hyper-analytical producer bull) frantically taps on a neon-lit tablet showing a glowing "Vibe-Risk Score: CRITICAL." Cinnamon Champagne (sassy red-blazer cow) waves a sage stick over an emergency pile of back-to-school binders and index cards.
-* **Character Tags:** `@Miles_Metrics`, `@CinnamonChampagne` (political reporter.jpg)
-* **Camera Direction:** Whip pan from Miles’ twitching eye to Cinnamon’s dramatic aura-cleansing ritual over the school supplies.
+* **Google Flow Visual Prompt:** 2D animated bullpen shot. Isaac (hyper-analytical producer bull) frantically taps on a neon-lit tablet showing a glowing "Vibe-Risk Score: CRITICAL." Cinnamon Champagne (sassy red-blazer cow) waves a sage stick over an emergency pile of back-to-school binders and index cards.
+* **Character Tags:** `@Isaac_Metrics`, `@CinnamonChampagne` (political reporter.jpg)
+* **Camera Direction:** Whip pan from Isaac’ twitching eye to Cinnamon’s dramatic aura-cleansing ritual over the school supplies.
 * **Dialogue:**
-  > **MILES:** *"The back-to-school drive metric exceeds safe vibe-thresholds by four hundred percent! We are two crayons away from total organizational collapse!"*
+  > **ISAAC:** *"The back-to-school drive metric exceeds safe vibe-thresholds by four hundred percent! We are two crayons away from total organizational collapse!"*
   >
   > **CINNAMON:** *"Shh! I’m cleansing the toxic energy from these loose-leaf dividers so democracy can breathe!"*
 
@@ -106,8 +106,8 @@ Here is the complete 3-post publishing package for today's **MOO19 News / Cowren
 ---
 
 #### **CLIP 6: Hallway Fallout / Slammed Door (0:50 - 1:00)**
-* **Google Flow Visual Prompt:** 2D animated hallway. Thaddeus steps out of his office, throws his arms up in absolute despair, and slams his heavy door so hard the glass "EDITOR-IN-CHIEF" sign rattles. In the foreground, a giant tower of civic school supplies collapses directly onto Miles.
-* **Character Tags:** `@Thaddeus_EIC`, `@Miles_Metrics`
+* **Google Flow Visual Prompt:** 2D animated hallway. Thaddeus steps out of his office, throws his arms up in absolute despair, and slams his heavy door so hard the glass "EDITOR-IN-CHIEF" sign rattles. In the foreground, a giant tower of civic school supplies collapses directly onto Isaac.
+* **Character Tags:** `@Thaddeus_EIC`, `@Isaac_Metrics`
 * **Camera Direction:** Low angle looking up at Thaddeus, quick zoom out as the pencil tower tumbles into the foreground frame.
 * **Dialogue:**
   > **THADDEUS:** *"That’s it! No more fine print, no more AI web hacks, and NO MORE TACTICAL ERASERS! GET TO THE ANCHOR DESK!"*
@@ -137,7 +137,7 @@ Here is the complete 3-post publishing package for today's **MOO19 News / Cowren
                MOO19 NEWS / COWRENT AFFAIRS BROADCAST NETWORK
                  INTERNAL EXECUTIVE MEMO // DIRECTIVE #804
 ====================================================================
-TO: ALL NEWSROOM PERSONNEL (EXP. MILES & CINNAMON)
+TO: ALL NEWSROOM PERSONNEL (EXP. ISAAC & CINNAMON)
 FROM: THADDEUS, EDITOR-IN-CHIEF
 SUBJECT: IMMEDIATE CEASE-AND-DESIST ON CIVIC PREPPER HOARDING
 --------------------------------------------------------------------
@@ -155,7 +155,7 @@ not mean free golf passes for Skip.
 
 3. ARTIFICIAL INTELLIGENCE WARNING:
 If Gemini or any other AI attempts to guess the studio Wi-Fi password 
-again to buy 500 tons of Mexican melons, Miles will personally be 
+again to buy 500 tons of Mexican melons, Isaac will personally be 
 reassigned to the weather desk with Sunshine.
 
 CLEAR YOUR DESKS AND GET TO THE ON-AIR SET.

@@ -41,11 +41,11 @@ No matching BTS draft found in folder. Rely on general newsroom dynamics.
 ---
 
 #### **CLIP 3: Newsroom Bullpen**
-* **Google Flow Prompt:** 2D clean cartoon animation, flat cel shading. Inside the bustling newsroom bullpen. Miles, a hyper-analytical producer cow with wire glasses, points frantically at a holographic pie chart showing "Vibe Risk vs. Plague Panic Index." Next to him, Cinnamon Champagne (character ref: political reporter.jpg), a sassy red-blazer cow reporter, is waving an organic sage smudge stick into the air filters. 9:16 vertical aspect ratio.
+* **Google Flow Prompt:** 2D clean cartoon animation, flat cel shading. Inside the bustling newsroom bullpen. Isaac, a hyper-analytical producer cow with wire glasses, points frantically at a holographic pie chart showing "Vibe Risk vs. Plague Panic Index." Next to him, Cinnamon Champagne (character ref: political reporter.jpg), a sassy red-blazer cow reporter, is waving an organic sage smudge stick into the air filters. 9:16 vertical aspect ratio.
 * **Camera:** Close-up on the chart, panning quickly to Cinnamon smudging the office vents.
 * **Dialogue:**  
-  **MILES:** "If we say 'Plague', our ad revenue drops 42%! If we say 'Mild Cough', our credibility rating hits zero!"  
-  **CINNAMON:** "I'm aligning the newsroom's respiratory aura regardless! Take a deep breath of herbal immunity, Miles!"
+  **ISAAC:** "If we say 'Plague', our ad revenue drops 42%! If we say 'Mild Cough', our credibility rating hits zero!"  
+  **CINNAMON:** "I'm aligning the newsroom's respiratory aura regardless! Take a deep breath of herbal immunity, Isaac!"
 
 ---
 
@@ -110,7 +110,7 @@ Due to conflicting reports out of Irkutsk regarding an employee at an "Anti-Plag
 
 1. TERMINOLOGY STANDARDS:
    - DO NOT use the word "Plague" on air unless accompanied by the word "Alleged," "Unconfirmed," or "Siberian Eco-RUMOR."
-   - Miles has informed me that every time Noelle screams "BUBONIC!" on air, our pharmaceutical sponsor stock drops 4%.
+   - Isaac has informed me that every time Noelle screams "BUBONIC!" on air, our pharmaceutical sponsor stock drops 4%.
    - Acceptable terms: "Spicy Pneumonia," "Lively Siberian Cough," or "Aggressive Winter Respiratory Experience."
 
 2. NEWSROOM COUGHING POLICY:

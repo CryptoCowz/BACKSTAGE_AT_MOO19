@@ -15,7 +15,7 @@
 ﻿COWRENT AFFAIRS | NOVEMBER 17–20, 2026
 Cowrent Affairs — The Hot Seat & the Cold Open
 November 17–20, 2026
-Episode context: Pete Hegseth is Cowrent Affairs’ featured interview guest for the week. Tiffany is delighted: her welcome is warm, her patriotic enthusiasm unmistakable, and her questions invite the confident, plainspoken exchange she came for. Valhalla sees an opportunity to test the secretary’s arguments rather than admire their delivery. Eight self-contained featured clips present selected exchanges through host setups, punchy guest responses and character-driven closing lines. The posts introduce each released clip and the guest’s visit to Cowrent Affairs. Hegseth speaks as an unapologetically proud veteran, not a cautious panelist. The hosts do not address each other in their promos or introductory posts; their ideological collision explodes in the accompanying bickering. Behind the scenes, Cinnamon’s unauthorized copier-vendor perks become a battle over guest access while Miles tries to keep the interview edit out of the hosts’ continuing contest to own the last word.
+Episode context: Pete Hegseth is Cowrent Affairs’ featured interview guest for the week. Tiffany is delighted: her welcome is warm, her patriotic enthusiasm unmistakable, and her questions invite the confident, plainspoken exchange she came for. Valhalla sees an opportunity to test the secretary’s arguments rather than admire their delivery. Eight self-contained featured clips present selected exchanges through host setups, punchy guest responses and character-driven closing lines. The posts introduce each released clip and the guest’s visit to Cowrent Affairs. Hegseth speaks as an unapologetically proud veteran, not a cautious panelist. The hosts do not address each other in their promos or introductory posts; their ideological collision explodes in the accompanying bickering. Behind the scenes, Cinnamon’s unauthorized copier-vendor perks become a battle over guest access while Isaac tries to keep the interview edit out of the hosts’ continuing contest to own the last word.
 Interview format: Each featured clip totals 120–130 spoken words across a host setup, a Hegseth response and a closing point. The intro post supplies a separate comic premise and context—not the video repeated in writing. Bickering follows the specific guest response and escalates the hosts’ opposing interpretations.
 Tuesday, November 17, 2026 — The Flag and the Orders
 Tiffany — Introductory X post
@@ -65,11 +65,11 @@ Here is your complete 3-column Instagram grid publishing package for *MOO19 News
 ---
 
 #### CLIP 3: Newsroom Bullpen — Metrics vs. Mood War (0:20–0:30)
-* **Google Flow Prompt:** 2D clean cel-shaded animation, 9:16 vertical. Hyper-analytical producer Miles holding a tablet showing red line charts titled 'VIBE-RISK SCORE', arguing with sassy red-blazer cow reporter Cinnamon (`political reporter.jpg`), who is holding a stack of VIP copier-vendor gift baskets.
-* **Camera:** Fast whip-pan between Miles and Cinnamon.
+* **Google Flow Prompt:** 2D clean cel-shaded animation, 9:16 vertical. Hyper-analytical producer Isaac holding a tablet showing red line charts titled 'VIBE-RISK SCORE', arguing with sassy red-blazer cow reporter Cinnamon (`political reporter.jpg`), who is holding a stack of VIP copier-vendor gift baskets.
+* **Camera:** Fast whip-pan between Isaac and Cinnamon.
 * **Dialogue:**
-  * **Miles:** "Cinnamon, your unauthorized copier vendor gave Pete exclusive access in exchange for unlimited magenta toner! Our workflow metrics are bleeding!"
-  * **Cinnamon:** "It’s called a morale ritual, Miles! Magenta toner feeds the soul!"
+  * **Isaac:** "Cinnamon, your unauthorized copier vendor gave Pete exclusive access in exchange for unlimited magenta toner! Our workflow metrics are bleeding!"
+  * **Cinnamon:** "It’s called a morale ritual, Isaac! Magenta toner feeds the soul!"
 
 ---
 
@@ -92,7 +92,7 @@ Here is your complete 3-column Instagram grid publishing package for *MOO19 News
 ---
 
 #### CLIP 6: Hallway Fallout / Slammed Door (0:50–1:00)
-* **Google Flow Prompt:** 2D clean cel-shaded animation, 9:16 vertical. Exterior of Thaddeus' office door. Thaddeus (`Jonah.jpg`) leans out, slams a clipboard against the doorframe, dropping cigar ash over Miles' spreadsheets, before slamming the door shut so hard the frosted glass rattles.
+* **Google Flow Prompt:** 2D clean cel-shaded animation, 9:16 vertical. Exterior of Thaddeus' office door. Thaddeus (`Jonah.jpg`) leans out, slams a clipboard against the doorframe, dropping cigar ash over Isaac' spreadsheets, before slamming the door shut so hard the frosted glass rattles.
 * **Camera:** Wide shot framing the hallway door, quick zoom to the slamming wood.
 * **Dialogue:**
   * **Thaddeus:** "Get Hegseth on set, get the copier guy off my floor, AND SOMEBODY FIND ME THAT HUNGARIAN CASH!" *(SLAMS DOOR)*
@@ -123,7 +123,7 @@ DATE: NOVEMBER 17, 2026
 
 2. PROTOCOL ON PATRIOTISM: Tiffany and Valhalla are no longer permitted to conduct 'Flag Loyalty Audits' in the bullpen. Valhalla, stop demanding defense attorneys for backyard barbecues. Tiffany, stop accusing the graphics department of treason when they use 48 stars instead of 50 on the lower thirds.
 
-3. WORKFLOW METRICS: Miles, take your "Vibe-Risk Matrix" and throw it in the shredder. If I see one more spreadsheet measuring the emotional distress of a paper jam, you are assigned to the 3 AM Hungarian Wood-Cash Watch.
+3. WORKFLOW METRICS: Isaac, take your "Vibe-Risk Matrix" and throw it in the shredder. If I see one more spreadsheet measuring the emotional distress of a paper jam, you are assigned to the 3 AM Hungarian Wood-Cash Watch.
 
 BACK TO WORK.
 - THADDEUS
@@ -132,7 +132,7 @@ BACK TO WORK.
 #### INSTAGRAM CAPTION & HASHTAGS
 > **Caption:** PAPERWORK UPDATE: Thaddeus has spoken. Effective immediately, vendor bribes cannot be traded for green room privileges, and "conscription by bunting" is banned from the studio floor. 📄🚫
 > 
-> Swipe up to read the full directive before Miles files a risk matrix about it.
+> Swipe up to read the full directive before Isaac files a risk matrix about it.
 >
 > **Hashtags:** `#MOO19News #InternalMemo #ShowrunnerLife #WorkplaceHumor #BehindTheScenes #AnimationCommunity #PastureUniverse #OfficePolitics`
 

@@ -16,7 +16,7 @@
 “Five Days, Forty-Seven Grievances & a Ballot Box”
 Episode dates: October 17–19, 2026
 Episode context: The country is running two opposite errands at once: trying to grieve and make sense of a devastating school shooting in Bend, Oregon, while Washington runs another personality-speed trial for the cameras. A five-day press-secretary tenure has already become a political unit of measurement. Rumors about who controls the White House have turned into a loyalty recital. Protest organizers are repackaging outrage as voter logistics, ICE is chasing a numbers target it insists is not a quota, and the refugee program is being asked to explain why its narrow front door is marked for one preferred group. Tiffany wants a country that can protect people, enforce laws, and still tell the truth about its machinery. Valhalla wants every glossy official story held up to the light until the seams start arguing back.
-Continuing secondary storyline: The Five-Day Review Board. After watching a White House spokesperson last five days, Thaddeus announces that every newsroom role will now be “acting” until it survives one workweek. Cinnamon promptly prints herself a badge reading Acting Senior Acting Assistant. Miles builds a stability matrix with 47 tabs, one for each unsigned grievance found in the Spokesbox. The Spokesbox itself has now served longer than several political careers, which makes it insufferably smug despite being made of cereal packaging.
+Continuing secondary storyline: The Five-Day Review Board. After watching a White House spokesperson last five days, Thaddeus announces that every newsroom role will now be “acting” until it survives one workweek. Cinnamon promptly prints herself a badge reading Acting Senior Acting Assistant. Isaac builds a stability matrix with 47 tabs, one for each unsigned grievance found in the Spokesbox. The Spokesbox itself has now served longer than several political careers, which makes it insufferably smug despite being made of cereal packaging.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Saturday, October 17, 2026 — Chapter One: The Locked Door and the Revolving Podium
 Tiffany — Introductory X post
@@ -68,12 +68,12 @@ Here is your complete 3-post publishing package for the **MOO19 News / Cowrent A
 ---
 
 #### **CLIP 3: Newsroom Bullpen (0:20–0:30)**
-* **Google Flow Prompt:** 2D cartoon animation, 9:16 vertical aspect ratio, flat cel shading. Newsroom open desk area. Miles, a skinny nervous producer bull with round glasses, points frantically at a glowing laptop screen with 47 colorful open spreadsheet tabs. Beside him, Cinnamon Champagne (political reporter.jpg), a red-blazer cow, proudly pins a giant laminated badge to her lapel.
-* **Character Tags:** `@Cinnamon_Reporter` (political reporter.jpg), `@Miles_Metrics`
+* **Google Flow Prompt:** 2D cartoon animation, 9:16 vertical aspect ratio, flat cel shading. Newsroom open desk area. Isaac, a skinny nervous producer bull with round glasses, points frantically at a glowing laptop screen with 47 colorful open spreadsheet tabs. Beside him, Cinnamon Champagne (political reporter.jpg), a red-blazer cow, proudly pins a giant laminated badge to her lapel.
+* **Character Tags:** `@Cinnamon_Reporter` (political reporter.jpg), `@Isaac_Metrics`
 * **Camera Direction:** Whip-pan from the complex spreadsheet screen to a close-up of Cinnamon's oversized badge.
 * **Dialogue:**
-  * **Miles:** "My Vibe-Risk Matrix has forty-seven tabs for unsigned grievances! The station's stability index is down 82%!"
-  * **Cinnamon:** "Log it all you want, Miles! As *Acting Senior Acting Assistant*, my morale ritual requires immediate gratitude journal entries!"
+  * **Isaac:** "My Vibe-Risk Matrix has forty-seven tabs for unsigned grievances! The station's stability index is down 82%!"
+  * **Cinnamon:** "Log it all you want, Isaac! As *Acting Senior Acting Assistant*, my morale ritual requires immediate gratitude journal entries!"
 
 ---
 
@@ -98,7 +98,7 @@ Here is your complete 3-post publishing package for the **MOO19 News / Cowrent A
 ---
 
 #### **CLIP 6: Hallway Fallout / Slammed Door (0:50–1:00)**
-* **Google Flow Prompt:** 2D cartoon animation, 9:16 vertical aspect ratio, flat cel shading. Outside Thaddeus' office. Thaddeus slams his frosted-glass office door violently. The vibration causes "THE SPOKESBOX" cereal box sitting on a wall shelf to tilt over and knock Miles right on the head. Sunshine Innocent Nimbus (weather_v2.jpg), a deadpan goth cow with black lipstick and pentagram necklace, stands in the background watching.
+* **Google Flow Prompt:** 2D cartoon animation, 9:16 vertical aspect ratio, flat cel shading. Outside Thaddeus' office. Thaddeus slams his frosted-glass office door violently. The vibration causes "THE SPOKESBOX" cereal box sitting on a wall shelf to tilt over and knock Isaac right on the head. Sunshine Innocent Nimbus (weather_v2.jpg), a deadpan goth cow with black lipstick and pentagram necklace, stands in the background watching.
 * **Character Tags:** `@Thaddeus_MOO19` (Jonah.jpg), `@SunshineNimbus` (weather_v2.jpg)
 * **Camera Direction:** Wide shot tracking the cereal box falling, ending on Sunshine’s motionless, unblinking face.
 * **Dialogue:**
@@ -147,7 +147,7 @@ this newsroom will now operate under the "Five-Day Review Mandate."
    - Everyone is currently "Acting." 
    - Cinnamon: Printing yourself an "Acting Senior Acting Assistant" 
      badge does not entitle you to an executive parking spot.
-   - Miles: Remove the 47 tabs of unsigned grievances from the server. 
+   - Isaac: Remove the 47 tabs of unsigned grievances from the server. 
      Grievances are no longer archived; they expire after 5 days.
 
 2. THE SPOKESBOX:
@@ -176,7 +176,7 @@ Editor-in-Chief, MOO19
 **Caption:**
 INTERNAL MEMO: Effective immediately, permanent job security is officially extinct at MOO19 News. 📝🔥
 
-If federal press secretaries come with an expiration date shorter than a carton of milk, why shouldn't our newsroom? Swipe up to read Thaddeus' new administrative decree—and pray for Miles' 47-tab grievance matrix.
+If federal press secretaries come with an expiration date shorter than a carton of milk, why shouldn't our newsroom? Swipe up to read Thaddeus' new administrative decree—and pray for Isaac' 47-tab grievance matrix.
 
 #MOO19News #NewsroomMemo #BehindTheScenes #WorkplaceSatire #CowrentAffairs #CorporateLife #SatireGram #ThePasture
 

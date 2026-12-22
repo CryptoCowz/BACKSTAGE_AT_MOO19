@@ -16,7 +16,7 @@
 Cowrent Affairs — “Promises, Polls & the Cardboard Coup”
 Episode dates: October 14–16, 2026
 Episode context: Washington has entered its favorite seasonal sport: declaring victory before the paperwork arrives. President Trump’s Iran strike pause is being sold as restraint while carriers, escorts, and sanctions keep the machinery humming. A new press secretary’s 14-minute debut has already turned the briefing room into a midterm speed-run; campaigns are reading polling snapshots like prophecy tablets, and an announced Russia-Ukraine energy truce appears to have misplaced its actual agreement. By Friday, a judicially authorized search at Rep. Ilhan Omar’s residence and a diplomatic ethics exit turn the volume up on government certainty versus the facts that can actually be said out loud. Tiffany wants strength with a ledger, a spine, and a deadline. Valhalla wants every official talking point put under a grow light until the fine print starts screaming.
-Continuing secondary storyline: The Cardboard Coup. The Spokesbox’s silence has become such a newsroom sensation that Cinnamon declares it a “values-driven communications model.” Miles builds a transparency dashboard proving the box has a 100% correction rate, mostly because it has issued zero claims. Thaddeus starts routing every staff dispute through the box, which responds with dignified, weaponized quiet. By the third day, Miles suspects Cinnamon is ghostwriting the Spokesbox’s non-statements—and Cinnamon suspects Miles is jealous of an editor made of recycled cereal packaging.
+Continuing secondary storyline: The Cardboard Coup. The Spokesbox’s silence has become such a newsroom sensation that Cinnamon declares it a “values-driven communications model.” Isaac builds a transparency dashboard proving the box has a 100% correction rate, mostly because it has issued zero claims. Thaddeus starts routing every staff dispute through the box, which responds with dignified, weaponized quiet. By the third day, Isaac suspects Cinnamon is ghostwriting the Spokesbox’s non-statements—and Cinnamon suspects Isaac is jealous of an editor made of recycled cereal packaging.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 Wednesday, October 14, 2026 — Chapter One: The Pause and the Podium
 Tiffany — Introductory X post
@@ -66,12 +66,12 @@ President Trump installed Katie Zacharia as press secretary last week to replace
 ---
 
 #### Clip 3: Newsroom Bullpen — Metrics vs. Mood War (0:20–0:30)
-* **Google Flow Prompt:** Clean bold 2D cartoon animation, flat cel shading, black outlines, 9:16 vertical. Newsroom bullpen with glowing computer screens. Hyper-analytical producer Miles, a frantic young bull with oversized glasses, points wildly at a glowing tablet displaying a "0% ERROR RATE / ZERO CLAIMS MADE" line graph. Beside him, sassy red-blazer cow reporter Cinnamon Champagne (political reporter.jpg) lovingly polishes the cardboard "Spokesbox" with a microfiber cloth and a mini podium mic attached to it.
-* **Character Tags:** Cinnamon Champagne (political reporter.jpg), Miles
-* **Camera Directions:** Medium whip-pan from Miles' glowing dashboard tablet over to Cinnamon hugging the cardboard Spokesbox.
+* **Google Flow Prompt:** Clean bold 2D cartoon animation, flat cel shading, black outlines, 9:16 vertical. Newsroom bullpen with glowing computer screens. Hyper-analytical producer Isaac, a frantic young bull with oversized glasses, points wildly at a glowing tablet displaying a "0% ERROR RATE / ZERO CLAIMS MADE" line graph. Beside him, sassy red-blazer cow reporter Cinnamon Champagne (political reporter.jpg) lovingly polishes the cardboard "Spokesbox" with a microfiber cloth and a mini podium mic attached to it.
+* **Character Tags:** Cinnamon Champagne (political reporter.jpg), Isaac
+* **Camera Directions:** Medium whip-pan from Isaac' glowing dashboard tablet over to Cinnamon hugging the cardboard Spokesbox.
 * **Dialogue / SFX:**
-  * **MILES:** "It has a zero-percent correction rate because it HASN'T SPOKEN A SINGLE WORD!"
-  * **CINNAMON:** "It’s a values-driven communications model, Miles. Respect the weaponized quiet."
+  * **ISAAC:** "It has a zero-percent correction rate because it HASN'T SPOKEN A SINGLE WORD!"
+  * **CINNAMON:** "It’s a values-driven communications model, Isaac. Respect the weaponized quiet."
 
 ---
 
@@ -96,7 +96,7 @@ President Trump installed Katie Zacharia as press secretary last week to replace
 ---
 
 #### Clip 6: Hallway Fallout & Slammed Door (0:50–1:00)
-* **Google Flow Prompt:** Clean bold 2D cartoon animation, flat cel shading, black outlines, 9:16 vertical. Outside Thaddeus' glass-walled office. Thaddeus (Jonah.jpg) steps out, looks at Miles and Cinnamon bickering over the Spokesbox, and hurls his lit cigar into an ash tray. He grabs the cereal box, drops it into a recycling bin, and slams his office door so hard the glass ripples.
+* **Google Flow Prompt:** Clean bold 2D cartoon animation, flat cel shading, black outlines, 9:16 vertical. Outside Thaddeus' glass-walled office. Thaddeus (Jonah.jpg) steps out, looks at Isaac and Cinnamon bickering over the Spokesbox, and hurls his lit cigar into an ash tray. He grabs the cereal box, drops it into a recycling bin, and slams his office door so hard the glass ripples.
 * **Character Tag:** Thaddeus (Jonah.jpg)
 * **Camera Directions:** Wide shot pulling back down the hall as the door slams shut; heavy vignettes on the frame edges.
 * **Dialogue / SFX:**
@@ -147,7 +147,7 @@ SUBJECT:  BRIEFING SPEEDRUNS, FOREIGN POLICY PAUSES, & THE "SPOKESBOX"
 3. TERMINATION OF THE "SPOKESBOX" PROTOCOL.
    Effective immediately, staff grievances will NO LONGER be routed 
    through the recycled Cheerios box sitting outside studio B. I do not 
-   care if Miles’ dashboard proves the box has a 100% correction rate. 
+   care if Isaac’ dashboard proves the box has a 100% correction rate. 
    Zero claims made equals zero accuracy—it just means the box has more 
    sense than this whole bullpen. Cinnamon, remove the miniature podium 
    mic from the cardboard flap before I shred it live on the 6 PM broadcast.

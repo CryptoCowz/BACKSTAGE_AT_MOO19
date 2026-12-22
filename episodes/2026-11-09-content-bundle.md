@@ -15,7 +15,7 @@
 ﻿COWRENT AFFAIRS | NOVEMBER 8–10, 2026
 Cowrent Affairs — The Gatekeeper, the Paper Trail & the Grievance Throne
 November 8–10, 2026
-Episode context: The post-election fight moves from who won to who gets access, who gets the records, and who gets to attach a soldier’s name to a spending demand. Tiffany wants President Trump’s new management team to stop letting political middlemen sell failure as sophistication. Valhalla considers the incoming Democratic majority an invitation to make powerful people explain themselves without a friendly host changing the subject. In the newsroom, Thaddeus discovers that naming Miles temporary head of workplace harmony has created a government nobody voted for. Cinnamon wants a title, Tiffany wants the rules enforced, and Valhalla wants a grievance hearing with refreshments. Miles wants the job to expire before he does.
+Episode context: The post-election fight moves from who won to who gets access, who gets the records, and who gets to attach a soldier’s name to a spending demand. Tiffany wants President Trump’s new management team to stop letting political middlemen sell failure as sophistication. Valhalla considers the incoming Democratic majority an invitation to make powerful people explain themselves without a friendly host changing the subject. In the newsroom, Thaddeus discovers that naming Isaac temporary head of workplace harmony has created a government nobody voted for. Cinnamon wants a title, Tiffany wants the rules enforced, and Valhalla wants a grievance hearing with refreshments. Isaac wants the job to expire before he does.
 Sunday, November 8, 2026 — The Access List and the Evidence Cart
 Tiffany — Introductory X post
 Post time: Sunday, November 8, 2026, 10:00 AM local time
@@ -49,7 +49,7 @@ Robert Garcia’s announced oversight targets include alleged corruption, immigr
 * **Visual / Google Flow Prompt:** 2D cartoon animation, 9:16 aspect ratio, clean bold lines, flat cel shading, *The Pasture* art style. Inside a messy retro newsroom office, Thaddeus (a grumpy bull with a flat-top head, powder blue shirt, loose orange tie, chewing a lit cigar, `Jonah.jpg` style) slams his hooves onto an oak desk piled with paper stacks labeled "WORKPLACE HARMONY TRUST MATRIX." Cigar smoke swirls overhead.
 * **Camera:** Medium shot, dynamic low-angle push-in on Thaddeus as the desk rattles.
 * **Dialogue:**  
-  **THADDEUS:** *(Growling through cigar)* I made Miles temporary Head of Workplace Harmony for *three hours*, and he gave me a 41-page matrix while Iran is out here microwave-hacking French supermarket butter!
+  **THADDEUS:** *(Growling through cigar)* I made Isaac temporary Head of Workplace Harmony for *three hours*, and he gave me a 41-page matrix while Iran is out here microwave-hacking French supermarket butter!
 
 ---
 
@@ -63,10 +63,10 @@ Robert Garcia’s announced oversight targets include alleged corruption, immigr
 ---
 
 **CLIP 3: Newsroom Bullpen — Metrics vs. Mood War (0:20–0:30)**
-* **Visual / Google Flow Prompt:** 2D cartoon animation, 9:16 aspect ratio. Busy newsroom bullpen. Miles (hyper-analytical nerd bull, wire-rim glasses, yellow tape measure around his neck, holding a digital tablet glowing red with "VIBE RISK: CRITICAL") flinches as Cinnamon Champagne (sassy cow reporter, sharp red blazer, holding a mic with a glittery pink windscreen, `political_reporter.jpg` style) aggressively thrusts a laminated title badge in his face. In the background, Sunshine (goth weather cow, black lipstick, pentagram necklace) deadpans into a mug.
-* **Camera:** Quick pan from Miles' panicked face to Cinnamon's dramatic badge pose.
+* **Visual / Google Flow Prompt:** 2D cartoon animation, 9:16 aspect ratio. Busy newsroom bullpen. Isaac (hyper-analytical nerd bull, wire-rim glasses, yellow tape measure around his neck, holding a digital tablet glowing red with "VIBE RISK: CRITICAL") flinches as Cinnamon Champagne (sassy cow reporter, sharp red blazer, holding a mic with a glittery pink windscreen, `political_reporter.jpg` style) aggressively thrusts a laminated title badge in his face. In the background, Sunshine (goth weather cow, black lipstick, pentagram necklace) deadpans into a mug.
+* **Camera:** Quick pan from Isaac' panicked face to Cinnamon's dramatic badge pose.
 * **Dialogue:**  
-  **CINNAMON:** My official title is now *Chief Morale Officer & Grievance Sentinel*, Miles! Log that into your precious spreadsheet before I file a formal ritual violation!  
+  **CINNAMON:** My official title is now *Chief Morale Officer & Grievance Sentinel*, Isaac! Log that into your precious spreadsheet before I file a formal ritual violation!  
   **SUNSHINE:** *(Background, monotone)* The French fridges melted. The cheese has embraced chaos. Just like my soul.
 
 ---
@@ -99,7 +99,7 @@ Robert Garcia’s announced oversight targets include alleged corruption, immigr
 
 #### REEL CAPTION & HASHTAGS
 
-> **@MOO19News:** When the House Oversight Committee tells the White House to "lawyer up," Stephen Miller takes the wheel, and France’s ice cream melts courtesy of cyber-warfare... Thaddeus mistakenly hands Miles the power to grade newsroom vibes. 
+> **@MOO19News:** When the House Oversight Committee tells the White House to "lawyer up," Stephen Miller takes the wheel, and France’s ice cream melts courtesy of cyber-warfare... Thaddeus mistakenly hands Isaac the power to grade newsroom vibes. 
 > 
 > Safe to say the 41-page "Trust Matrix" didn't survive the 10:00 AM editorial meeting. 🥛📉 CLAWBACK THE MIC!
 > 
@@ -126,7 +126,7 @@ DATE:      NOVEMBER 9, 2026
 SUBJECT:   IMMEDIATE TERMINATION OF THE "WORKPLACE HARMONY MATRIX"
 --------------------------------------------------------------------
 
-1. EFFECTIVE 0800 HOURS, MILES IS HEREBY RELIEVED OF HIS DUTIES AS 
+1. EFFECTIVE 0800 HOURS, ISAAC IS HEREBY RELIEVED OF HIS DUTIES AS 
    TEMPORARY HEAD OF WORKPLACE HARMONY. HIS 41-PAGE "VIBE-RISK 
    EVALUATION FORM" HAS BEEN FED INTO THE SHREDDER. 
 
@@ -160,7 +160,7 @@ THADDEUS, EDITOR-IN-CHIEF
 
 #### INSTAGRAM CAPTION & HASHTAGS
 
-> **@MOO19News:** The temporary regime of "Workplace Harmony" lasted exactly 18 hours before Thaddeus found Miles' 41-page trust matrix on his desk. 
+> **@MOO19News:** The temporary regime of "Workplace Harmony" lasted exactly 18 hours before Thaddeus found Isaac' 41-page trust matrix on his desk. 
 > 
 > Effective immediately: The evidence carts are banned from the hallway, Cinnamon’s morale badges are voided, and everyone is back on hard news coverage. Swipe up to read the full executive decree. 🗞️⚡
 > 
