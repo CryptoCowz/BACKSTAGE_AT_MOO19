@@ -57,7 +57,7 @@ My favorite hobby is winning arguments. This rescue has left me dangerously agre
 #### CLIP 3: Newsroom Bullpen — Metrics vs. The Boss’s Breakfast
 * **Google Flow Prompt:** `2D animated scene, 9:16 vertical. Open newsroom office bullpen filled with glowing server racks. Isaac (hyper-analytical producer bull, thick glasses, blue dress shirt) sweating over a tablet showing a zeroed-out Microsoft Outlook uptime graph, while Cinnamon Champagne (sassy red-blazer cow, political reporter.jpg) leans over his desk with a smug mug of espresso. Flat cel shading.`
 * **Character Reference Tags:** `@Isaac, @Cinnamon (political reporter.jpg)`
-* **Camera Directions:** Low-angle push-in on Isaac' twitching eye, panning across to Cinnamon holding a sleek, silver-engraved invitation card.
+* **Camera Directions:** Low-angle push-in on Isaac's twitching eye, panning across to Cinnamon holding a sleek, silver-engraved invitation card.
 * **Dialogue:**
   * **ISAAC:** "Outlook is down globally, chip export controls are unraveling in Cabinet feuds, and my Vibe-Risk Score is in the toilet!"
   * **CINNAMON:** *(Sipping espresso)* "Sucks for your spreadsheet, Isaac. Thaddeus just invited me to private executive breakfast. Enjoy your instant coffee, Valhalla’s losing his assistant to my barista by noon."

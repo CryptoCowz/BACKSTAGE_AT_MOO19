@@ -69,7 +69,7 @@ Pete Hegseth: I answer for decisions. I don't apologize for defending America. D
 #### CLIP 3: Newsroom Bullpen (0:20–0:30)
 * **Google Flow Prompt:** 2D clean bold animated style, flat cel shading, black outlines. Newsroom office setting. Isaac, a skinny nervous bull producer with glasses, holding a tablet displaying a neon pink graph labeled "Vibe-Risk Score." Cinnamon Champagne, a sassy red-blazer cow reporter with big curly hair, sits on the edge of a desk sipping a dark roast espresso.
 * **Character Tags:** Isaac (Producer), Cinnamon Champagne (political reporter.jpg)
-* **Camera Direction:** Mid-shot, rapid whip-pan from Isaac' tablet to Cinnamon's smirking face.
+* **Camera Direction:** Mid-shot, rapid whip-pan from Isaac's tablet to Cinnamon's smirking face.
 * **Dialogue:**
   **ISAAC:** "Cinnamon! The copier vendor’s foam-to-milk ratio is spiking our newsroom Vibe-Risk Score into the red! We can't edit the Hegseth segment under high caffeine!"
   **CINNAMON:** "Isaac, sweetie, high caffeine is the only reason this network covers tariffs and stray dogs in the same hour."
@@ -127,7 +127,7 @@ Champagne accepted a "Commercial-Grade Dual-Boiler
 Espresso System" from our leasing vendor in exchange 
 for priority press passes to the Hegseth interview. 
 Effective immediately, the machine is impounded in my 
-office. Isaac' "Vibe-Risk Metrics" regarding milk 
+office. Isaac's "Vibe-Risk Metrics" regarding milk 
 foaming levels are hereby shredded.
 
 2. HEGSETH EDITORIAL AUDIT:

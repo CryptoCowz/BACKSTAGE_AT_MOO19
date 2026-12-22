@@ -75,7 +75,7 @@ Here is your complete 3-post Instagram publishing package for **MOO19 News / Cow
 #### **CLIP 3 (0:20 – 0:30): Newsroom Bullpen (Metrics vs. Mood)**
 * **Google Flow Prompt:** `2D animated style, 9:16 aspect ratio. Isaac, a hyper-analytical producer bull in a sweater vest, scanning color-coded badges with a barcode reader, while Cinnamon Champagne (political reporter.jpg), a red-blazer cow, hangs velvet privacy curtains over a cardboard cutout frame labeled 'TRANSPARENCY WINDOW'. Flat cel shading, studio background.`
 * **Character Reference Tag:** Cinnamon Champagne (`political reporter.jpg`), Isaac
-* **Camera Directions:** Whip-pan from Isaac’ digital scanner to Cinnamon dramatically fluffing velvet curtains.
+* **Camera Directions:** Whip-pan from Isaac’s digital scanner to Cinnamon dramatically fluffing velvet curtains.
 * **Dialogue:**  
   **ISAAC:** "Your energetic clearance bracelet has a Level 4 Vibe-Risk score, Cinnamon!"  
   **CINNAMON:** "Your color-coded badge is blocking my heart-chakra access to the copy machine, Isaac!"
@@ -103,7 +103,7 @@ Here is your complete 3-post Instagram publishing package for **MOO19 News / Cow
 ---
 
 #### **CLIP 6 (0:50 – 1:00): Hallway Fallout / Slammed Door**
-* **Google Flow Prompt:** `2D animated style, 9:16 aspect ratio. Thaddeus (Jonah.jpg) stomping past Isaac' badge scanner and ripping down Cinnamon's cardboard 'TRANSPARENCY WINDOW', furiously kicking open an electrical panel labeled 'MAIN BREAKER'. Sparks fly in bold 2D cartoon style.`
+* **Google Flow Prompt:** `2D animated style, 9:16 aspect ratio. Thaddeus (Jonah.jpg) stomping past Isaac's badge scanner and ripping down Cinnamon's cardboard 'TRANSPARENCY WINDOW', furiously kicking open an electrical panel labeled 'MAIN BREAKER'. Sparks fly in bold 2D cartoon style.`
 * **Character Reference Tag:** Thaddeus (`Jonah.jpg`)
 * **Camera Directions:** Low angle tracking shot following Thaddeus as he kicks the electrical box door open.
 * **Dialogue:**  
@@ -144,7 +144,7 @@ Near the Water Cooler" and briefly designated as "THE CORNER OF
 MUTUALLY ASSURED COMPETENCE" is once again PUBLIC SPACE.
 
 I have confiscated:
-1. Isaac’ 41-page "Color-Coded Badge & Vibe-Risk Access Matrix."
+1. Isaac’s 41-page "Color-Coded Badge & Vibe-Risk Access Matrix."
 2. Cinnamon’s box of glow-in-the-dark "Energetic Clearance" wristbands.
 3. The cardboard frame labeled "TRANSPARENCY WINDOW" (which had 
    neither transparency nor glass).

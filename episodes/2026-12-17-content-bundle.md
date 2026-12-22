@@ -120,7 +120,7 @@ SUBJECT:   BRAIN-ROT COMPLIANCE, GOLD HOARDING & TIKTOK DANCING
 
 4. MORALE RITUAL CESSATION:
    Cinnamon’s "Gratitude Palo Santo" is hereby BANNED. It set off 
-   the ceiling sprinklers and ruined Isaac’ 14-page vibe-risk matrix.
+   the ceiling sprinklers and ruined Isaac’s 14-page vibe-risk matrix.
 
 GET BACK TO WORK. WE HAVE A BROADCAST AT FIVE.
 

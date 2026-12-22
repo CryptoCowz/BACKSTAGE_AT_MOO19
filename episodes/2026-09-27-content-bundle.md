@@ -74,7 +74,7 @@ Valhalla builds an East Room out of cereal boxes and seats tiny cardboard robots
 * **Google Flow Prompt:**  
   `2D clean cartoon animation, 9:16 vertical video. Active TV newsroom bullpen. Isaac, a skinny hyper-analytical producer bull with glasses and clipboard, holding up a massive spreadsheet chart titled "NAPKIN MERIT SCORE MATRIX." Next to him, Cinnamon Champagne [political reporter.jpg], a sassy red-blazer cow reporter, aggressively ringing a golden brass dinner bell in his face every time he speaks. In the background, velvet stanchion ropes block off a corner desk area. Cel-shaded animation, flat colors.`
 * **Character Tags:** Isaac, Cinnamon `[political reporter.jpg]`
-* **Camera Directions:** Whip-pan from Isaac’ complex chart over to Cinnamon’s ringing bell close-up, fast zoom on the brass bell clapper.
+* **Camera Directions:** Whip-pan from Isaac’s complex chart over to Cinnamon’s ringing bell close-up, fast zoom on the brass bell clapper.
 * **Dialogue / Audio:**
   * **Isaac:** *(Nervously pointing to chart)* "According to my algorithm, your seating priority score drops twelve points for non-sanctioned morale rituals—"
   * **Cinnamon:** *(Ringing bell forcefully)* **DING!** "That's a leverage violation, Isaac! No napkin score is ruining my corner newsroom state dinner!"
@@ -105,7 +105,7 @@ Valhalla builds an East Room out of cereal boxes and seats tiny cardboard robots
 
 ### **Clip 6: Hallway Fallout / Slammed Door (0:50 - 1:00)**
 * **Google Flow Prompt:**  
-  `2D clean cartoon animation, 9:16 vertical video. Wide shot of Thaddeus' glass corner office door inside the newsroom hallway. Isaac' spreadsheet matrix poster, Cinnamon's velvet rope, and a cardboard robot box fly through the open doorway. Thaddeus [Jonah.jpg] slams his heavy frosted-glass door shut, making the stencil lettering "THADDEUS - EDITOR-IN-CHIEF" vibrate violently. Cel-shaded visual style.`
+  `2D clean cartoon animation, 9:16 vertical video. Wide shot of Thaddeus' glass corner office door inside the newsroom hallway. Isaac's spreadsheet matrix poster, Cinnamon's velvet rope, and a cardboard robot box fly through the open doorway. Thaddeus [Jonah.jpg] slams his heavy frosted-glass door shut, making the stencil lettering "THADDEUS - EDITOR-IN-CHIEF" vibrate violently. Cel-shaded visual style.`
 * **Character Tag:** Thaddeus `[Jonah.jpg]`
 * **Camera Directions:** Static eye-level camera shot, sudden crash zoom into the vibrating frosted glass door sign as it slams.
 * **Dialogue / Audio:**
@@ -115,7 +115,7 @@ Valhalla builds an East Room out of cereal boxes and seats tiny cardboard robots
 ---
 
 ### **REEL CAPTION & HASHTAGS**
-> **@MOO19News:** A two-month trade truce, billionaire seating charts in the East Room, and Iranian ministers waiting on Washington's official rejection—yet the real war in our bullpen is over Isaac’ Napkin Score Algorithm. 🐮📊
+> **@MOO19News:** A two-month trade truce, billionaire seating charts in the East Room, and Iranian ministers waiting on Washington's official rejection—yet the real war in our bullpen is over Isaac’s Napkin Score Algorithm. 🐮📊
 >
 > Is temporary diplomacy actual leverage, or just kicking the tariff down the road while tech lords eat sea bass? Valhalla and Tiffany battle it out at the desk while Thaddeus revokes all seating privileges permanently.
 >
@@ -145,7 +145,7 @@ Effective immediately, the following mandates are absolute:
    velvet ropes outside the corner desk before I use them to tow 
    your brass bell into the Potomac.
 
-2. ISAAC’ "NAPKIN MERIT SCORE MATRIX" IS CONFISCATED. No employee 
+2. ISAAC’s "NAPKIN MERIT SCORE MATRIX" IS CONFISCATED. No employee 
    of this network will be assigned a seat based on a 41-page workflow 
    metric spreadsheet. We report news; we do not rank bovine dignity 
    by napkin folding scores.

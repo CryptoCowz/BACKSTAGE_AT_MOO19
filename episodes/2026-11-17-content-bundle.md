@@ -92,7 +92,7 @@ Here is your complete 3-column Instagram grid publishing package for *MOO19 News
 ---
 
 #### CLIP 6: Hallway Fallout / Slammed Door (0:50–1:00)
-* **Google Flow Prompt:** 2D clean cel-shaded animation, 9:16 vertical. Exterior of Thaddeus' office door. Thaddeus (`Jonah.jpg`) leans out, slams a clipboard against the doorframe, dropping cigar ash over Isaac' spreadsheets, before slamming the door shut so hard the frosted glass rattles.
+* **Google Flow Prompt:** 2D clean cel-shaded animation, 9:16 vertical. Exterior of Thaddeus' office door. Thaddeus (`Jonah.jpg`) leans out, slams a clipboard against the doorframe, dropping cigar ash over Isaac's spreadsheets, before slamming the door shut so hard the frosted glass rattles.
 * **Camera:** Wide shot framing the hallway door, quick zoom to the slamming wood.
 * **Dialogue:**
   * **Thaddeus:** "Get Hegseth on set, get the copier guy off my floor, AND SOMEBODY FIND ME THAT HUNGARIAN CASH!" *(SLAMS DOOR)*

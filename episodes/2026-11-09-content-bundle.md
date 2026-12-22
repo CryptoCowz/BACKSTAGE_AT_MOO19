@@ -64,7 +64,7 @@ Robert Garcia’s announced oversight targets include alleged corruption, immigr
 
 **CLIP 3: Newsroom Bullpen — Metrics vs. Mood War (0:20–0:30)**
 * **Visual / Google Flow Prompt:** 2D cartoon animation, 9:16 aspect ratio. Busy newsroom bullpen. Isaac (hyper-analytical nerd bull, wire-rim glasses, yellow tape measure around his neck, holding a digital tablet glowing red with "VIBE RISK: CRITICAL") flinches as Cinnamon Champagne (sassy cow reporter, sharp red blazer, holding a mic with a glittery pink windscreen, `political_reporter.jpg` style) aggressively thrusts a laminated title badge in his face. In the background, Sunshine (goth weather cow, black lipstick, pentagram necklace) deadpans into a mug.
-* **Camera:** Quick pan from Isaac' panicked face to Cinnamon's dramatic badge pose.
+* **Camera:** Quick pan from Isaac's panicked face to Cinnamon's dramatic badge pose.
 * **Dialogue:**  
   **CINNAMON:** My official title is now *Chief Morale Officer & Grievance Sentinel*, Isaac! Log that into your precious spreadsheet before I file a formal ritual violation!  
   **SUNSHINE:** *(Background, monotone)* The French fridges melted. The cheese has embraced chaos. Just like my soul.
@@ -160,7 +160,7 @@ THADDEUS, EDITOR-IN-CHIEF
 
 #### INSTAGRAM CAPTION & HASHTAGS
 
-> **@MOO19News:** The temporary regime of "Workplace Harmony" lasted exactly 18 hours before Thaddeus found Isaac' 41-page trust matrix on his desk. 
+> **@MOO19News:** The temporary regime of "Workplace Harmony" lasted exactly 18 hours before Thaddeus found Isaac's 41-page trust matrix on his desk. 
 > 
 > Effective immediately: The evidence carts are banned from the hallway, Cinnamon’s morale badges are voided, and everyone is back on hard news coverage. Swipe up to read the full executive decree. 🗞️⚡
 > 

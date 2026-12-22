@@ -66,7 +66,7 @@ Here is the complete 3-post publishing package for the **MOO19 News / Cowrent Af
 #### **Clip 3: Newsroom Bullpen** (0:20–0:30)
 * **Google Flow Prompt:** 2D cartoon animation, flat cel shading, vertical 9:16 layout. Inside a newsroom bullpen with computer monitors and glowing spreadsheets. A hyper-analytical male producer with glasses (Isaac) holds up a massive printed spreadsheet titled 'Vibe-Risk Matrix (47 Tabs)'. Beside him, a sassy cow reporter in a bright red blazer (Cinnamon, political reporter.jpg) proudly slaps a oversized laminated label onto her lapel that reads 'ACTING SENIOR ACTING ASSISTANT'.
 * **Character Reference Tags:** Isaac & Cinnamon Champagne (`political reporter.jpg`)
-* **Camera Directions:** Quick whip-pan from Isaac’ massive spreadsheet to a close-up of Cinnamon tapping her ridiculous new badge.
+* **Camera Directions:** Quick whip-pan from Isaac’s massive spreadsheet to a close-up of Cinnamon tapping her ridiculous new badge.
 * **Dialogue:**  
   **ISAAC:** "My matrix tracked 47 grievances inside the Spokesbox. Our stability score is currently negative seven!"  
   **CINNAMON:** "Log it all you want, Isaac! That’s *Acting Senior Acting Assistant* Cinnamon to you!"

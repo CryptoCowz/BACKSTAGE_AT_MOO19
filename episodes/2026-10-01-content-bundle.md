@@ -63,7 +63,7 @@ Here is the complete 3-post publishing package for today's **MOO19 News / Cowren
 
 **CLIP 3: NEWSROOM BULLPEN (10s)**
 * **Google Flow Video Prompt:** Newsroom floor background, 2D flat style. Cinnamon Champagne (political reporter.jpg), a sassy red-blazer cow wearing a plastic silver toy space helmet, speaks energetically into a handheld voicemail recorder while Isaac points frantically at a large workflow grid board labeled "JURISDICTION RISK MATRIX".
-* **Camera:** Whip pan from Cinnamon to Isaac’ micro-managed flow chart.
+* **Camera:** Whip pan from Cinnamon to Isaac’s micro-managed flow chart.
 * **Cinnamon (political reporter.jpg):** "Welcome to the People's Hotline! Caller three says the breakroom microwave smells like burnt grass!"
 * **Isaac:** "Invalid! That caller didn't select an administrative jurisdiction before complaining!"
 
@@ -119,7 +119,7 @@ To clarify recent newsroom confusion:
 2. Forwarding caller complaints regarding breakroom toner, 
    SpaceX engine telemetry, or Nvidia share buybacks directly 
    to my landline is a fireable offense.
-3. Isaac' 14-page "Jurisdiction Approval Matrix" for caller 
+3. Isaac's 14-page "Jurisdiction Approval Matrix" for caller 
    complaints has been used to light my afternoon cigar.
 
 If I hear one more voicemail asking whether "Super Intelligence" 

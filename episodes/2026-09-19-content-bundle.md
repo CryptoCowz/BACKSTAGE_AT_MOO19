@@ -75,7 +75,7 @@ Here is the complete 3-post publishing package for today's **MOO19 News / Cowren
 #### **CLIP 3: Newsroom Bullpen (0:20 - 0:30)**
 * **Google Flow Visual Prompt:** 2D animated bullpen shot. Isaac (hyper-analytical producer bull) frantically taps on a neon-lit tablet showing a glowing "Vibe-Risk Score: CRITICAL." Cinnamon Champagne (sassy red-blazer cow) waves a sage stick over an emergency pile of back-to-school binders and index cards.
 * **Character Tags:** `@Isaac_Metrics`, `@CinnamonChampagne` (political reporter.jpg)
-* **Camera Direction:** Whip pan from Isaac’ twitching eye to Cinnamon’s dramatic aura-cleansing ritual over the school supplies.
+* **Camera Direction:** Whip pan from Isaac’s twitching eye to Cinnamon’s dramatic aura-cleansing ritual over the school supplies.
 * **Dialogue:**
   > **ISAAC:** *"The back-to-school drive metric exceeds safe vibe-thresholds by four hundred percent! We are two crayons away from total organizational collapse!"*
   >
